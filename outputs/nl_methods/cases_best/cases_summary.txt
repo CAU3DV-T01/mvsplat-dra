@@ -1,0 +1,6 @@
+8 cases; mean PSNR / LPIPS
+  MVSplat                      25.258 / 0.0986
+  ULR                          27.974 / 0.0742
+  dra_R                        28.081 / 0.0726
+  ULR                          PSNR above MVSplat in 8 of 8 cases
+  dra_R                        PSNR above MVSplat in 8 of 8 cases

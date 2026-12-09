@@ -1,0 +1,42 @@
+/home/jongminlee/dwm/envs/dwm/lib/python3.12/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/jongminlee/dwm/envs/dwm/lib/python3.12/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/home/jongminlee/nl_final/venv/lib/python3.12/site-packages/lpips/lpips.py:107: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  self.load_state_dict(torch.load(model_path, map_location='cpu'), strict=False)
+/home/jongminlee/dwm/envs/dwm/lib/python3.12/site-packages/hydra/_internal/defaults_list.py:251: UserWarning: In 'main': Defaults list is missing `_self_`. See https://hydra.cc/docs/1.2/upgrades/1.0_to_1.1/default_composition_order for more information
+  warnings.warn(msg, UserWarning)
+/home/jongminlee/nl_final/repo/analysis/nl_common.py:61: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  state = torch.load(REPO / "checkpoints/re10k.ckpt", map_location="cpu")["state_dict"]
+/home/jongminlee/nl_final/repo/analysis/nl_dra.py:344: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  ck = torch.load(Path(out_dir) / "dra.pt", map_location="cpu")
+/home/jongminlee/dwm/envs/dwm/lib/python3.12/site-packages/hydra/_internal/defaults_list.py:251: UserWarning: In 'main': Defaults list is missing `_self_`. See https://hydra.cc/docs/1.2/upgrades/1.0_to_1.1/default_composition_order for more information
+  warnings.warn(msg, UserWarning)
+/home/jongminlee/nl_final/repo/analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/dwm/envs/dwm/lib/python3.12/site-packages/torch/functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /pytorch/aten/src/ATen/native/TensorShape.cpp:4381.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+{'case': '26245c3bf975cb44:123', 'psnr_MVSplat': 22.71, 'lpips_MVSplat': 0.091, 'nlcov_MVSplat': 20.361, 'psnr_ULR': 22.904, 'lpips_ULR': 0.0894, 'nlcov_ULR': 21.85, 'psnr_dra_R': 23.102, 'lpips_dra_R': 0.089, 'nlcov_dra_R': 21.857, 'psnr_dra_F': 22.907, 'lpips_dra_F': 0.0891, 'nlcov_dra_F': 21.754}
+{'case': '5206d9e5172df68f:56', 'psnr_MVSplat': 18.929, 'lpips_MVSplat': 0.23, 'nlcov_MVSplat': 14.077, 'psnr_ULR': 18.944, 'lpips_ULR': 0.229, 'nlcov_ULR': 14.067, 'psnr_dra_R': 19.045, 'lpips_dra_R': 0.23, 'nlcov_dra_R': 14.197, 'psnr_dra_F': 18.991, 'lpips_dra_F': 0.2317, 'nlcov_dra_F': 14.231}
+{'case': 'eaa1d6038da0dcd2:242', 'psnr_MVSplat': 26.782, 'lpips_MVSplat': 0.0921, 'nlcov_MVSplat': 23.31, 'psnr_ULR': 26.761, 'lpips_ULR': 0.0924, 'nlcov_ULR': 23.246, 'psnr_dra_R': 26.781, 'lpips_dra_R': 0.0917, 'nlcov_dra_R': 23.433, 'psnr_dra_F': 26.899, 'lpips_dra_F': 0.0919, 'nlcov_dra_F': 23.347}
+{'case': '5019141f04d70770:96', 'psnr_MVSplat': 22.766, 'lpips_MVSplat': 0.1824, 'nlcov_MVSplat': 19.728, 'psnr_ULR': 22.182, 'lpips_ULR': 0.1838, 'nlcov_ULR': 19.557, 'psnr_dra_R': 22.216, 'lpips_dra_R': 0.1872, 'nlcov_dra_R': 19.509, 'psnr_dra_F': 22.186, 'lpips_dra_F': 0.1895, 'nlcov_dra_F': 19.689}
+{'case': '53b1b930bfa3659f:84', 'psnr_MVSplat': 24.194, 'lpips_MVSplat': 0.1305, 'nlcov_MVSplat': 19.379, 'psnr_ULR': 25.774, 'lpips_ULR': 0.1021, 'nlcov_ULR': 21.145, 'psnr_dra_R': 25.845, 'lpips_dra_R': 0.099, 'nlcov_dra_R': 21.034, 'psnr_dra_F': 26.196, 'lpips_dra_F': 0.0978, 'nlcov_dra_F': 21.694}
+{'case': 'a0dda4b2ec17cde1:73', 'psnr_MVSplat': 16.439, 'lpips_MVSplat': 0.362, 'nlcov_MVSplat': 16.891, 'psnr_ULR': 16.393, 'lpips_ULR': 0.3588, 'nlcov_ULR': 16.795, 'psnr_dra_R': 17.356, 'lpips_dra_R': 0.3519, 'nlcov_dra_R': 17.118, 'psnr_dra_F': 16.508, 'lpips_dra_F': 0.36, 'nlcov_dra_F': 16.936}
+{'case': 'ff20a3e943ea6d63:122', 'psnr_MVSplat': 22.661, 'lpips_MVSplat': 0.1454, 'nlcov_MVSplat': 22.74, 'psnr_ULR': 22.913, 'lpips_ULR': 0.1421, 'nlcov_ULR': 24.718, 'psnr_dra_R': 22.98, 'lpips_dra_R': 0.1385, 'nlcov_dra_R': 25.745, 'psnr_dra_F': 23.028, 'lpips_dra_F': 0.1393, 'nlcov_dra_F': 25.726}
+{'case': 'b56b799c550929c9:38', 'psnr_MVSplat': 18.894, 'lpips_MVSplat': 0.168, 'nlcov_MVSplat': 23.182, 'psnr_ULR': 18.895, 'lpips_ULR': 0.1654, 'nlcov_ULR': 23.105, 'psnr_dra_R': 22.019, 'lpips_dra_R': 0.1696, 'nlcov_dra_R': 23.556, 'psnr_dra_F': 19.024, 'lpips_dra_F': 0.1662, 'nlcov_dra_F': 23.436}
+{'case': '0190fe72a727c853:74', 'psnr_MVSplat': 17.544, 'lpips_MVSplat': 0.2233, 'nlcov_MVSplat': 20.061, 'psnr_ULR': 17.547, 'lpips_ULR': 0.2229, 'nlcov_ULR': 20.078, 'psnr_dra_R': 17.655, 'lpips_dra_R': 0.2227, 'nlcov_dra_R': 20.22, 'psnr_dra_F': 17.656, 'lpips_dra_F': 0.2221, 'nlcov_dra_F': 20.146}
+{'case': '44be029ec85609c5:74', 'psnr_MVSplat': 21.676, 'lpips_MVSplat': 0.0941, 'nlcov_MVSplat': 17.716, 'psnr_ULR': 22.203, 'lpips_ULR': 0.0865, 'nlcov_ULR': 17.691, 'psnr_dra_R': 22.263, 'lpips_dra_R': 0.0868, 'nlcov_dra_R': 17.786, 'psnr_dra_F': 23.149, 'lpips_dra_F': 0.0842, 'nlcov_dra_F': 17.959}
+{'case': 'a9aa153e56d42a24:158', 'psnr_MVSplat': 12.446, 'lpips_MVSplat': 0.3742, 'nlcov_MVSplat': 18.068, 'psnr_ULR': 12.474, 'lpips_ULR': 0.3611, 'nlcov_ULR': 18.134, 'psnr_dra_R': 16.476, 'lpips_dra_R': 0.3624, 'nlcov_dra_R': 18.383, 'psnr_dra_F': 12.542, 'lpips_dra_F': 0.3603, 'nlcov_dra_F': 18.214}
+{'case': 'd8107498918cb3ee:146', 'psnr_MVSplat': 21.328, 'lpips_MVSplat': 0.3315, 'nlcov_MVSplat': 21.735, 'psnr_ULR': 21.74, 'lpips_ULR': 0.3317, 'nlcov_ULR': 21.837, 'psnr_dra_R': 22.147, 'lpips_dra_R': 0.3223, 'nlcov_dra_R': 22.068, 'psnr_dra_F': 21.816, 'lpips_dra_F': 0.3312, 'nlcov_dra_F': 22.086}
+12 cases; mean PSNR / LPIPS
+  MVSplat                      20.531 / 0.2020
+  ULR                          20.727 / 0.1971
+  dra_R                        21.490 / 0.1959
+  dra_F                        20.909 / 0.1969
+  ULR                          PSNR above MVSplat in 9 of 12 cases
+  dra_R                        PSNR above MVSplat in 10 of 12 cases
+  dra_F                        PSNR above MVSplat in 11 of 12 cases
+covered NL region (Marigold, A >= 0.95), 12 cases: mean PSNR difference to MVSplat
+  ULR                          +0.415 dB, above MVSplat in 6
+  dra_R                        +0.638 dB, above MVSplat in 11
+  dra_F                        +0.664 dB, above MVSplat in 11

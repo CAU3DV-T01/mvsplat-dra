@@ -1,0 +1,7 @@
+Build cuda_12.6.r12.6/compiler.35059454_0
+torch 2.10.0+cu126 True numpy 2.2.6
+Failed to build diff_gaussian_rasterization
+error: failed-wheel-build-for-install
+
+× Failed to build installable wheels for some pyproject.toml based projects
+╰─> diff_gaussian_rasterization

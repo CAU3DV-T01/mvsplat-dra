@@ -1,0 +1,17 @@
+== q_ce03 (--sel_ce 0.03) done 02:09
+A = q_ce03, B = q_B32; differences A - B on the 'dra' column
+=== random-origin scenes (n = 200) ===
+  image PSNR        +0.0030 (-0.0058 to +0.0123), better in 52 %
+  region nlnew      +0.0072 (-0.0028 to +0.0181), better in 61 % (186 scenes)
+  region lum        +0.0100 (-0.0270 to +0.0413), better in 55 % (157 scenes)
+  region rest       +0.0002 (-0.0079 to +0.0090), better in 50 % (200 scenes)
+  matched excess    -0.00002 (-0.00011 to +0.00006); negative = A has the smaller excess
+== q_cep15 (--sel_ce 0.01 --sel_patch 15) done 02:17
+A = q_cep15, B = q_B32; differences A - B on the 'dra' column
+=== random-origin scenes (n = 200) ===
+  image PSNR        +0.0008 (-0.0079 to +0.0093), better in 55 %
+  region nlnew      +0.0121 (+0.0001 to +0.0238), better in 67 % (186 scenes)
+  region lum        +0.0137 (-0.0224 to +0.0466), better in 58 % (157 scenes)
+  region rest       -0.0038 (-0.0133 to +0.0061), better in 44 % (200 scenes)
+  matched excess    +0.00002 (-0.00009 to +0.00013); negative = A has the smaller excess
+ALL DONE 02:17

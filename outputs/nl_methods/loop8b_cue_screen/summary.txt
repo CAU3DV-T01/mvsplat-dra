@@ -1,0 +1,14 @@
+1432 targets, 479 scenes; mean share of selected pixels 0.256
+  ulr      Spearman with the benefit of view 1: +0.020 (+0.007 to +0.034) | weighted sign agreement: +0.630 (+0.619 to +0.641)
+  share    Spearman with the benefit of view 1: +0.053 (+0.042 to +0.064) | weighted sign agreement: +0.550 (+0.542 to +0.558)
+  opacity  Spearman with the benefit of view 1: +0.029 (+0.014 to +0.044) | weighted sign agreement: +0.507 (+0.496 to +0.517)
+  front    Spearman with the benefit of view 1: -0.060 (-0.074 to -0.046) | weighted sign agreement: +0.462 (+0.452 to +0.473)
+  magnif   Spearman with the benefit of view 1: +0.022 (+0.007 to +0.037) | weighted sign agreement: +0.504 (+0.490 to +0.518)
+  xview    Spearman with the benefit of view 1: +0.075 (+0.064 to +0.086) | weighted sign agreement: +0.554 (+0.545 to +0.563)
+targets near the midpoint (|w_pos - 0.5| < 0.1): 296
+  ulr      Spearman +0.021 | weighted sign agreement 0.517
+  share    Spearman +0.044 | weighted sign agreement 0.525
+  opacity  Spearman +0.044 | weighted sign agreement 0.510
+  front    Spearman -0.074 | weighted sign agreement 0.461
+  magnif   Spearman +0.031 | weighted sign agreement 0.505
+  xview    Spearman +0.066 | weighted sign agreement 0.554

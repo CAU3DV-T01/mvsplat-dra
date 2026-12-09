@@ -1,0 +1,32 @@
+80 scenes (random origin, unsaturated non-Lambertian share of the middle target >= 0.1); mean share 0.243
+held-out middle target: difference to the released model, mean over scenes (95 % interval)
+[image PSNR: base 24.181]
+  ulr      +0.1551 (+0.0804 to +0.2552), better in 74 %
+  const0.25 +0.0189 (-0.0035 to +0.0453), better in 59 %
+  const0.5 -0.0319 (-0.0757 to +0.0180), better in 44 %
+  const1   -0.3306 (-0.4570 to -0.2100), better in 16 %
+  xlay     +0.1959 (+0.1340 to +0.2741), better in 89 %
+[non-Lambertian region PSNR: base 22.214]
+  ulr      +0.1343 (+0.0811 to +0.1934), better in 72 %
+  const0.25 -0.0036 (-0.0241 to +0.0164), better in 51 %
+  const0.5 -0.0829 (-0.1328 to -0.0393), better in 30 %
+  const1   -0.4407 (-0.5943 to -0.3048), better in 20 %
+  xlay     +0.1187 (+0.0788 to +0.1627), better in 82 %
+[rest region PSNR: base 24.932]
+  ulr      +0.1543 (+0.0670 to +0.2657), better in 69 %
+  const0.25 +0.0153 (-0.0125 to +0.0466), better in 50 %
+  const0.5 -0.0223 (-0.0740 to +0.0338), better in 42 %
+  const1   -0.2779 (-0.4004 to -0.1601), better in 26 %
+  xlay     +0.2329 (+0.1593 to +0.3269), better in 85 %
+[matched excess in the non-Lambertian region: base +0.01141; negative change = smaller excess]
+  ulr      change +0.00003 (-0.00092 to +0.00130), +0.2 %
+  const0.25 change +0.00004 (-0.00032 to +0.00041), +0.4 %
+  const0.5 change +0.00005 (-0.00068 to +0.00079), +0.5 %
+  const1   change -0.00002 (-0.00169 to +0.00163), -0.2 %
+  xlay     change -0.00013 (-0.00102 to +0.00113), -1.2 %
+[fitted outer targets, PSNR: base 25.254]
+  xlay     25.622 (+0.369)
+[fitted xlay_gate: mean over non-Lambertian context pixels 0.1825, over the rest 0.1544; larger in non-Lambertian pixels in 79 % of scenes]
+[fitted xlay_beta: mean over non-Lambertian context pixels 0.0183, over the rest 0.0069; larger in non-Lambertian pixels in 89 % of scenes]
+[fitted xlay_m: mean over non-Lambertian context pixels 2.0595, over the rest 2.0223; larger in non-Lambertian pixels in 80 % of scenes]
+[fitted xlay_m_weighted: mean over non-Lambertian context pixels 2.3316]

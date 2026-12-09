@@ -1,0 +1,31 @@
+80 scenes (random origin, unsaturated non-Lambertian share of the middle target >= 0.1); mean share 0.243
+held-out middle target: difference to the released model, mean over scenes (95 % interval)
+[image PSNR: base 24.181]
+  ulr      +0.1551 (+0.0804 to +0.2552), better in 74 %
+  veil     +1.5174 (+1.1133 to +1.9580), better in 80 %
+  generic  +2.7791 (+1.9620 to +3.6212), better in 81 %
+  lobe     +2.1875 (+1.7253 to +2.6692), better in 92 %
+[non-Lambertian region PSNR: base 22.214]
+  ulr      +0.1343 (+0.0834 to +0.1938), better in 72 %
+  veil     +1.6158 (+1.2057 to +2.0503), better in 81 %
+  generic  +2.9818 (+2.2202 to +3.7951), better in 81 %
+  lobe     +2.0252 (+1.5391 to +2.5373), better in 86 %
+[rest region PSNR: base 24.932]
+  ulr      +0.1543 (+0.0643 to +0.2600), better in 69 %
+  veil     +1.4266 (+1.0003 to +1.8870), better in 71 %
+  generic  +2.7165 (+1.8879 to +3.5913), better in 79 %
+  lobe     +2.2508 (+1.7726 to +2.7682), better in 95 %
+[matched excess in the non-Lambertian region: base +0.01141; negative change = smaller excess]
+  ulr      change +0.00003 (-0.00091 to +0.00135), +0.2 %
+  veil     change -0.00482 (-0.00916 to -0.00129), -42.3 %
+  generic  change -0.00237 (-0.00735 to +0.00280), -20.8 %
+  lobe     change -0.00150 (-0.00680 to +0.00359), -13.1 %
+[fitted outer targets, PSNR: base 25.254]
+  veil     29.898 (+4.644)
+  generic  36.432 (+11.178)
+  lobe     30.472 (+5.219)
+[fitted veil_beta: mean over non-Lambertian context pixels 0.1525, over the rest 0.0722; larger in non-Lambertian pixels in 99 % of scenes]
+[fitted veil_m: mean over non-Lambertian context pixels 2.1397, over the rest 2.0923; larger in non-Lambertian pixels in 66 % of scenes]
+[fitted veil_m_weighted: mean over non-Lambertian context pixels 2.2368]
+[fitted generic_depth_scale: mean over non-Lambertian context pixels 1.0306, over the rest 1.0210; larger in non-Lambertian pixels in 64 % of scenes]
+[fitted lobe_lobe_s: mean over non-Lambertian context pixels 0.1001, over the rest 0.0634; larger in non-Lambertian pixels in 84 % of scenes]

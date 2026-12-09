@@ -1,0 +1,14 @@
+12 cases; mean PSNR / LPIPS
+  MVSplat                      20.531 / 0.2020
+  ULR                          20.727 / 0.1971
+  dra_R                        21.490 / 0.1959
+  q_R                          21.375 / 0.1978
+  q_gain                       21.347 / 0.1981
+  q_sel                        20.825 / 0.1991
+  q_ch48                       21.328 / 0.1980
+  ULR                          PSNR above MVSplat in 9 of 12 cases
+  dra_R                        PSNR above MVSplat in 10 of 12 cases
+  q_R                          PSNR above MVSplat in 11 of 12 cases
+  q_gain                       PSNR above MVSplat in 11 of 12 cases
+  q_sel                        PSNR above MVSplat in 10 of 12 cases
+  q_ch48                       PSNR above MVSplat in 11 of 12 cases

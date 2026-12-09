@@ -1,0 +1,46 @@
+=== random-origin scenes (n = 325) ===
+[image PSNR, difference to base]
+  ulr     26.574  +0.3470 (+0.2981 to +0.3993), better in 87 %
+  ad      26.221  -0.0066 (-0.0140 to +0.0007), better in 48 %
+  ad_ulr  26.567  +0.3404 (+0.2908 to +0.3919), better in 85 %
+[region nlnew: PSNR difference to base, 322 scenes, base 23.288]
+  ulr     +0.2672 (+0.2210 to +0.3169), better in 84 %
+  ad      +0.0101 (+0.0025 to +0.0177), better in 62 %
+  ad_ulr  +0.2772 (+0.2286 to +0.3244), better in 79 %
+[region lum: PSNR difference to base, 278 scenes, base 30.227]
+  ulr     +0.2744 (+0.1834 to +0.3712), better in 68 %
+  ad      +0.0407 (+0.0228 to +0.0576), better in 71 %
+  ad_ulr  +0.3181 (+0.2254 to +0.4133), better in 74 %
+[region rest: PSNR difference to base, 325 scenes, base 26.491]
+  ulr     +0.2306 (+0.1882 to +0.2766), better in 82 %
+  ad      -0.0137 (-0.0216 to -0.0058), better in 42 %
+  ad_ulr  +0.2174 (+0.1744 to +0.2641), better in 78 %
+[matched excess of |error| in the unsaturated non-Lambertian region, 324 scenes; negative change = smaller excess]
+  base    +0.01116
+  ulr     +0.01022  change -0.00095 (-0.00132 to -0.00055), -8.5 %
+  ad      +0.01109  change -0.00007 (-0.00014 to -0.00001), -0.6 %
+  ad_ulr  +0.01014  change -0.00102 (-0.00139 to -0.00062), -9.1 %
+[adapter output depth_scale: mean over non-Lambertian context pixels 0.9969, over the rest 0.9969, larger in non-Lambertian pixels in 41 % of scenes]
+=== outlier-origin scenes (n = 158) ===
+[image PSNR, difference to base]
+  ulr     24.588  +0.3214 (+0.2508 to +0.4009), better in 79 %
+  ad      24.266  -0.0004 (-0.0102 to +0.0090), better in 58 %
+  ad_ulr  24.591  +0.3246 (+0.2555 to +0.4007), better in 79 %
+[region nlnew: PSNR difference to base, 156 scenes, base 21.558]
+  ulr     +0.2182 (+0.1530 to +0.3051), better in 76 %
+  ad      +0.0091 (-0.0034 to +0.0193), better in 62 %
+  ad_ulr  +0.2308 (+0.1641 to +0.3225), better in 76 %
+[region lum: PSNR difference to base, 118 scenes, base 26.443]
+  ulr     +0.2031 (+0.1057 to +0.3073), better in 67 %
+  ad      +0.0442 (+0.0217 to +0.0670), better in 67 %
+  ad_ulr  +0.2507 (+0.1485 to +0.3564), better in 69 %
+[region rest: PSNR difference to base, 158 scenes, base 23.757]
+  ulr     +0.1567 (+0.1072 to +0.2084), better in 68 %
+  ad      -0.0066 (-0.0182 to +0.0046), better in 51 %
+  ad_ulr  +0.1536 (+0.1045 to +0.2074), better in 71 %
+[matched excess of |error| in the unsaturated non-Lambertian region, 157 scenes; negative change = smaller excess]
+  base    +0.01149
+  ulr     +0.01078  change -0.00071 (-0.00132 to -0.00012), -6.2 %
+  ad      +0.01146  change -0.00003 (-0.00009 to +0.00003), -0.2 %
+  ad_ulr  +0.01074  change -0.00075 (-0.00133 to -0.00014), -6.5 %
+[adapter output depth_scale: mean over non-Lambertian context pixels 0.9969, over the rest 0.9969, larger in non-Lambertian pixels in 38 % of scenes]

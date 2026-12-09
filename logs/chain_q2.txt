@@ -1,0 +1,22 @@
+== q_ce (--sel_ce 0.01 --sel_bce 0) done 00:32
+  dra        26.9714  vs base +0.4539 (+0.3751 to +0.5406), better in 91 %
+  dra        vs base +0.4651 (+0.3767 to +0.5699), better in 90 %
+  dra        vs base +0.5563 (+0.4056 to +0.7136), better in 78 %
+== q_deep (--deep) done 00:39
+  dra        26.9274  vs base +0.4100 (+0.3344 to +0.4975), better in 87 %
+  dra        vs base +0.4007 (+0.3126 to +0.5073), better in 87 %
+  dra        vs base +0.5494 (+0.3997 to +0.7096), better in 78 %
+  dra        vs base +0.5651 (+0.4108 to +0.7322), better in 80 %
+  q_deep                       21.355 / 0.1977
+  ULR                          PSNR above MVSplat in 9 of 12 cases
+  dra_R                        PSNR above MVSplat in 10 of 12 cases
+  q_R                          PSNR above MVSplat in 11 of 12 cases
+  q_ce                         PSNR above MVSplat in 11 of 12 cases
+  q_deep                       PSNR above MVSplat in 11 of 12 cases
+covered NL region (Marigold, A >= 0.95), 12 cases: mean PSNR difference to MVSplat
+  ULR                          +0.415 dB, above MVSplat in 6
+  dra_R                        +0.638 dB, above MVSplat in 11
+  q_R                          +0.491 dB, above MVSplat in 11
+  q_ce                         +0.591 dB, above MVSplat in 11
+  q_deep                       +0.529 dB, above MVSplat in 10
+ALL DONE 00:40

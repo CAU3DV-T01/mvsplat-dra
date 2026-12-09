@@ -1,0 +1,5 @@
+GPU: NVIDIA H100 PCIe; 40 scenes, first 3 excluded from the timing
+  base    38.1 ms per scene (sd 0.8), peak 1.38 GB
+  ulr     48.8 ms per scene (sd 1.4), peak 1.40 GB
+  dra     61.3 ms per scene (sd 15.5), peak 1.40 GB
+  DRA parameters: 475,214 (feats R)

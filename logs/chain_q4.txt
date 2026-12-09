@@ -1,0 +1,73 @@
+== q_B32 done 00:47 "s_per_step": 0.074 DRA (R, ch 32, gain head False, selection CE 0.01): 475,214 parameters
+[image PSNR]
+  dra        26.9778  vs base +0.4604 (+0.3918 to +0.5330), better in 90 %
+  dra vs ulr +0.1009 (+0.0761 to +0.1254), better in 78 %
+[region nlcov: PSNR difference, 163 scenes, base 23.319]
+  dra        vs base +0.4787 (+0.3766 to +0.5925), better in 87 %
+  dra vs ulr  +0.1324 (+0.1015 to +0.1636), better in 83 %
+[region lumcov: PSNR difference, 157 scenes, base 32.867]
+  dra        vs base +0.5387 (+0.3811 to +0.7092), better in 75 %
+  dra vs ulr  +0.1224 (+0.0444 to +0.1943), better in 66 %
+[region restcov: PSNR difference, 200 scenes, base 27.211]
+  dra        vs base +0.2922 (+0.2209 to +0.3689), better in 76 %
+  dra vs ulr  +0.0801 (+0.0507 to +0.1111), better in 68 %
+[region nlnew: PSNR difference, 186 scenes, base 22.512]
+  dra        vs base +0.4240 (+0.3544 to +0.4981), better in 91 %
+  dra vs ulr  +0.1430 (+0.1174 to +0.1698), better in 86 %
+== q_B64 done 00:54 "s_per_step": 0.083 DRA (R, ch 64, gain head False, selection CE 0.01): 1,853,582 parameters
+[image PSNR]
+  dra        26.9580  vs base +0.4405 (+0.3715 to +0.5128), better in 90 %
+  dra vs ulr +0.0811 (+0.0530 to +0.1091), better in 74 %
+[region nlcov: PSNR difference, 163 scenes, base 23.319]
+  dra        vs base +0.4633 (+0.3626 to +0.5774), better in 82 %
+  dra vs ulr  +0.1170 (+0.0914 to +0.1433), better in 83 %
+[region lumcov: PSNR difference, 157 scenes, base 32.867]
+  dra        vs base +0.5942 (+0.4304 to +0.7718), better in 76 %
+  dra vs ulr  +0.1779 (+0.0949 to +0.2559), better in 72 %
+[region restcov: PSNR difference, 200 scenes, base 27.211]
+  dra        vs base +0.2599 (+0.1853 to +0.3384), better in 72 %
+  dra vs ulr  +0.0478 (+0.0124 to +0.0850), better in 63 %
+[region nlnew: PSNR difference, 186 scenes, base 22.512]
+  dra        vs base +0.4228 (+0.3527 to +0.4972), better in 91 %
+  dra vs ulr  +0.1417 (+0.1178 to +0.1662), better in 89 %
+== q_B128 done 01:02 "s_per_step": 0.099 DRA (R, ch 128, gain head False, selection CE 0.01): 7,319,822 parameters
+[image PSNR]
+  dra        26.9098  vs base +0.3924 (+0.3253 to +0.4623), better in 88 %
+  dra vs ulr +0.0329 (+0.0065 to +0.0600), better in 62 %
+[region nlcov: PSNR difference, 163 scenes, base 23.319]
+  dra        vs base +0.4141 (+0.3158 to +0.5244), better in 80 %
+  dra vs ulr  +0.0679 (+0.0396 to +0.0964), better in 71 %
+[region lumcov: PSNR difference, 157 scenes, base 32.867]
+  dra        vs base +0.6146 (+0.4440 to +0.7944), better in 81 %
+  dra vs ulr  +0.1983 (+0.1256 to +0.2673), better in 77 %
+[region restcov: PSNR difference, 200 scenes, base 27.211]
+  dra        vs base +0.1996 (+0.1252 to +0.2779), better in 66 %
+  dra vs ulr  -0.0124 (-0.0471 to +0.0248), better in 50 %
+[region nlnew: PSNR difference, 186 scenes, base 22.512]
+  dra        vs base +0.3921 (+0.3204 to +0.4671), better in 88 %
+  dra vs ulr  +0.1110 (+0.0852 to +0.1366), better in 88 %
+12 cases; mean PSNR / LPIPS
+  MVSplat                      20.531 / 0.2020
+  ULR                          20.727 / 0.1971
+  dra_R                        21.490 / 0.1959
+  q_R                          21.375 / 0.1978
+  q_ce                         21.273 / 0.1985
+  q_B32                        20.786 / 0.1975
+  q_B64                        20.788 / 0.1972
+  q_B128                       20.773 / 0.1972
+  ULR                          PSNR above MVSplat in 9 of 12 cases
+  dra_R                        PSNR above MVSplat in 10 of 12 cases
+  q_R                          PSNR above MVSplat in 11 of 12 cases
+  q_ce                         PSNR above MVSplat in 11 of 12 cases
+  q_B32                        PSNR above MVSplat in 10 of 12 cases
+  q_B64                        PSNR above MVSplat in 11 of 12 cases
+  q_B128                       PSNR above MVSplat in 11 of 12 cases
+covered NL region (Marigold, A >= 0.95), 12 cases: mean PSNR difference to MVSplat
+  ULR                          +0.415 dB, above MVSplat in 6
+  dra_R                        +0.638 dB, above MVSplat in 11
+  q_R                          +0.491 dB, above MVSplat in 11
+  q_ce                         +0.591 dB, above MVSplat in 11
+  q_B32                        +0.567 dB, above MVSplat in 11
+  q_B64                        +0.572 dB, above MVSplat in 11
+  q_B128                       +0.543 dB, above MVSplat in 10
+ALL DONE 01:03

@@ -1,0 +1,51 @@
+80 scenes (random origin, unsaturated non-Lambertian share of the middle target >= 0.1); mean share 0.243
+held-out middle target: difference to the released model, mean over scenes (95 % interval)
+[image PSNR: base 24.181]
+  ulr      +0.1551 (+0.0804 to +0.2552), better in 74 %
+  const0.5 -1.1114 (-1.4356 to -0.8228), better in 10 %
+  const1   -2.3757 (-2.8742 to -1.8810), better in 5 %
+  sam3_reflect0.5 -0.1477 (-0.2444 to -0.0674), better in 14 %
+  sam3_reflect1 -0.3122 (-0.4645 to -0.1789), better in 8 %
+  sam3_light0.5 -0.4153 (-0.6211 to -0.2510), better in 12 %
+  sam3_light1 -0.7773 (-1.0772 to -0.5128), better in 9 %
+  dms_gloss0.5 -0.7825 (-1.0450 to -0.5537), better in 10 %
+  dms_gloss1 -1.6813 (-2.1173 to -1.3011), better in 6 %
+  marigold_res0.5 -1.0808 (-1.4104 to -0.7864), better in 5 %
+  marigold_res1 -2.3382 (-2.8657 to -1.8617), better in 2 %
+[non-Lambertian region PSNR: base 22.214]
+  ulr      +0.1343 (+0.0817 to +0.1937), better in 72 %
+  const0.5 -1.5360 (-1.9692 to -1.1507), better in 8 %
+  const1   -3.4060 (-4.0946 to -2.7718), better in 6 %
+  sam3_reflect0.5 -0.1529 (-0.2614 to -0.0674), better in 14 %
+  sam3_reflect1 -0.4170 (-0.6277 to -0.2361), better in 9 %
+  sam3_light0.5 -0.4419 (-0.6916 to -0.2380), better in 11 %
+  sam3_light1 -0.9364 (-1.3000 to -0.6053), better in 6 %
+  dms_gloss0.5 -1.0927 (-1.4733 to -0.7581), better in 14 %
+  dms_gloss1 -2.4336 (-3.0335 to -1.8594), better in 5 %
+  marigold_res0.5 -1.4914 (-1.9353 to -1.1136), better in 10 %
+  marigold_res1 -3.3991 (-4.1024 to -2.7711), better in 4 %
+[rest region PSNR: base 24.932]
+  ulr      +0.1543 (+0.0666 to +0.2624), better in 69 %
+  const0.5 -0.4799 (-0.7126 to -0.2605), better in 34 %
+  const1   -0.8954 (-1.2220 to -0.5835), better in 21 %
+  sam3_reflect0.5 -0.1063 (-0.2056 to -0.0295), better in 19 %
+  sam3_reflect1 -0.1596 (-0.3260 to -0.0418), better in 19 %
+  sam3_light0.5 -0.1770 (-0.2820 to -0.0886), better in 24 %
+  sam3_light1 -0.2418 (-0.3885 to -0.1196), better in 24 %
+  dms_gloss0.5 -0.2224 (-0.3546 to -0.1030), better in 31 %
+  dms_gloss1 -0.4450 (-0.6412 to -0.2724), better in 22 %
+  marigold_res0.5 -0.4024 (-0.6186 to -0.2192), better in 28 %
+  marigold_res1 -0.6514 (-0.9295 to -0.4175), better in 22 %
+[matched excess in the non-Lambertian region: base +0.01141; negative change = smaller excess]
+  ulr      change +0.00003 (-0.00091 to +0.00127), +0.2 %
+  const0.5 change +0.00731 (+0.00408 to +0.01062), +64.0 %
+  const1   change +0.02152 (+0.01478 to +0.02855), +188.6 %
+  sam3_reflect0.5 change +0.00025 (-0.00087 to +0.00129), +2.2 %
+  sam3_reflect1 change +0.00134 (-0.00042 to +0.00315), +11.8 %
+  sam3_light0.5 change +0.00107 (-0.00004 to +0.00225), +9.4 %
+  sam3_light1 change +0.00279 (+0.00108 to +0.00458), +24.5 %
+  dms_gloss0.5 change +0.00442 (+0.00219 to +0.00667), +38.7 %
+  dms_gloss1 change +0.01234 (+0.00801 to +0.01685), +108.2 %
+  marigold_res0.5 change +0.00746 (+0.00449 to +0.01055), +65.4 %
+  marigold_res1 change +0.02135 (+0.01497 to +0.02802), +187.1 %
+[fitted outer targets, PSNR: base 25.254]

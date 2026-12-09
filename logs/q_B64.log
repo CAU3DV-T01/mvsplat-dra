@@ -1,0 +1,21 @@
+3444 training samples from 1148 scenes, 16 validation samples
+/home/jongminlee/dwm/envs/dwm/lib/python3.12/site-packages/hydra/_internal/defaults_list.py:251: UserWarning: In 'main': Defaults list is missing `_self_`. See https://hydra.cc/docs/1.2/upgrades/1.0_to_1.1/default_composition_order for more information
+  warnings.warn(msg, UserWarning)
+/home/jongminlee/nl_final/repo/analysis/nl_common.py:61: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  state = torch.load(REPO / "checkpoints/re10k.ckpt", map_location="cpu")["state_dict"]
+DRA (R, ch 64, gain head False, selection CE 0.01): 1,853,582 parameters, 61 input channels
+/home/jongminlee/dwm/envs/dwm/lib/python3.12/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/jongminlee/dwm/envs/dwm/lib/python3.12/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/home/jongminlee/nl_final/venv/lib/python3.12/site-packages/lpips/lpips.py:107: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  self.load_state_dict(torch.load(model_path, map_location='cpu'), strict=False)
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:414: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  f = torch.from_numpy(np.ascontiguousarray(frames[i])).to(DEV).float() / 255
+/home/jongminlee/dwm/envs/dwm/lib/python3.12/site-packages/torch/functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /pytorch/aten/src/ATen/native/TensorShape.cpp:4381.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+{"step": 0, "val_base": 26.78259539604187, "val_ulr": 27.156628370285034, "val_dra": 27.17025327682495}
+{"step": 1000, "minutes": 1.39, "s_per_step": 0.083, "train_loss": 0.0286, "train_base": 25.3508, "train_ulr": 25.6522, "train_dra": 25.8792, "train_beta": 0.007, "train_virt": 0.0032, "train_w_shift": 0.0355, "val_base": 26.7826, "val_ulr": 27.1566, "val_dra": 27.1665, "peak_gb": 2.28}
+{"step": 2000, "minutes": 2.76, "s_per_step": 0.083, "train_loss": 0.0274, "train_base": 25.5017, "train_ulr": 25.7795, "train_dra": 25.9926, "train_beta": 0.0108, "train_virt": 0.0046, "train_w_shift": 0.0294, "val_base": 26.7826, "val_ulr": 27.1566, "val_dra": 27.1918, "peak_gb": 2.28}
+{"step": 3000, "minutes": 4.13, "s_per_step": 0.083, "train_loss": 0.0278, "train_base": 24.7517, "train_ulr": 25.0406, "train_dra": 25.3396, "train_beta": 0.0351, "train_virt": 0.0146, "train_w_shift": 0.0294, "val_base": 26.7826, "val_ulr": 27.1566, "val_dra": 27.231, "peak_gb": 2.28}
+saved /home/jongminlee/nl_final/repo/outputs/nl_methods/q_B64/dra.pt; peak GPU 2.28 GB; 4.2 min

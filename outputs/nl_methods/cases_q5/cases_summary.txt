@@ -1,0 +1,18 @@
+12 cases; mean PSNR / LPIPS
+  MVSplat                      20.531 / 0.2020
+  ULR                          20.727 / 0.1971
+  dra_R                        21.490 / 0.1959
+  q_B32                        20.786 / 0.1975
+  L_B32                        20.924 / 0.1962
+  L_B64                        20.904 / 0.1959
+  ULR                          PSNR above MVSplat in 9 of 12 cases
+  dra_R                        PSNR above MVSplat in 10 of 12 cases
+  q_B32                        PSNR above MVSplat in 10 of 12 cases
+  L_B32                        PSNR above MVSplat in 11 of 12 cases
+  L_B64                        PSNR above MVSplat in 10 of 12 cases
+covered NL region (Marigold, A >= 0.95), 12 cases: mean PSNR difference to MVSplat
+  ULR                          +0.415 dB, above MVSplat in 6
+  dra_R                        +0.638 dB, above MVSplat in 11
+  q_B32                        +0.567 dB, above MVSplat in 11
+  L_B32                        +0.663 dB, above MVSplat in 12
+  L_B64                        +0.664 dB, above MVSplat in 12

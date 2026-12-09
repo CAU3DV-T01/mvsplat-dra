@@ -1,0 +1,517 @@
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:344: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  ck = torch.load(Path(out_dir) / "dra.pt", map_location="cpu")
+/home/jongminlee/dwm/envs/dwm/lib/python3.12/site-packages/hydra/_internal/defaults_list.py:251: UserWarning: In 'main': Defaults list is missing `_self_`. See https://hydra.cc/docs/1.2/upgrades/1.0_to_1.1/default_composition_order for more information
+  warnings.warn(msg, UserWarning)
+/home/jongminlee/nl_final/repo/analysis/nl_common.py:61: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  state = torch.load(REPO / "checkpoints/re10k.ckpt", map_location="cpu")["state_dict"]
+/home/jongminlee/dwm/envs/dwm/lib/python3.12/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/jongminlee/dwm/envs/dwm/lib/python3.12/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/home/jongminlee/nl_final/venv/lib/python3.12/site-packages/lpips/lpips.py:107: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  self.load_state_dict(torch.load(model_path, map_location='cpu'), strict=False)
+/home/jongminlee/dwm/envs/dwm/lib/python3.12/site-packages/hydra/_internal/defaults_list.py:251: UserWarning: In 'main': Defaults list is missing `_self_`. See https://hydra.cc/docs/1.2/upgrades/1.0_to_1.1/default_composition_order for more information
+  warnings.warn(msg, UserWarning)
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/dwm/envs/dwm/lib/python3.12/site-packages/torch/functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /pytorch/aten/src/ATen/native/TensorShape.cpp:4381.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+1 scenes, 0.0 min
+5 scenes, 0.1 min
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+100 scenes, 1.2 min
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+200 scenes, 2.3 min
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+300 scenes, 3.5 min
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+400 scenes, 4.6 min
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+500 scenes, 5.8 min
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+600 scenes, 6.9 min
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+700 scenes, 8.1 min
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+800 scenes, 9.3 min
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+900 scenes, 10.4 min
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+1000 scenes, 11.6 min
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+1100 scenes, 12.7 min
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+1200 scenes, 13.9 min
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+=== all-origin scenes (n = 1220) ===
+[image PSNR]
+  base       26.4257
+  ulr        26.8046  vs base +0.3789 (+0.3525 to +0.4058), better in 85 %
+  dra        27.1823  vs base +0.7566 (+0.7115 to +0.8025), better in 94 %
+  dra_blend  26.8336  vs base +0.4079 (+0.3807 to +0.4360), better in 87 %
+  ulr_pp     22.2497  vs base -4.1760 (-4.4273 to -3.9321), better in 10 %
+  dra_novirt 27.1822  vs base +0.7565 (+0.7098 to +0.8037), better in 93 %
+  dra vs ulr +0.3776 (+0.3514 to +0.4048), better in 93 %
+  dra vs ulr_pp +4.9326 (+4.6841 to +5.1908), better in 95 %
+[image SSIM]
+  base       0.8699
+  ulr        0.8750  vs base +0.0051 (+0.0047 to +0.0055), better in 92 %
+  dra        0.8775  vs base +0.0076 (+0.0071 to +0.0081), better in 95 %
+  dra_blend  0.8755  vs base +0.0056 (+0.0052 to +0.0060), better in 93 %
+  ulr_pp     0.8386  vs base -0.0313 (-0.0332 to -0.0294), better in 11 %
+  dra_novirt 0.8776  vs base +0.0077 (+0.0072 to +0.0083), better in 95 %
+  dra vs ulr +0.0025 (+0.0023 to +0.0027), better in 92 %
+  dra vs ulr_pp +0.0389 (+0.0370 to +0.0407), better in 97 %
+[image LPIPS (lower is better; differences are base - variant)]
+  base       0.1279
+  ulr        0.1235  vs base +0.0044 (+0.0041 to +0.0047), better in 87 %
+  dra        0.1218  vs base +0.0061 (+0.0056 to +0.0065), better in 91 %
+  dra_blend  0.1230  vs base +0.0049 (+0.0045 to +0.0052), better in 90 %
+  ulr_pp     0.1564  vs base -0.0286 (-0.0303 to -0.0269), better in 10 %
+  dra_novirt 0.1217  vs base +0.0062 (+0.0058 to +0.0067), better in 90 %
+  dra vs ulr +0.0017 (+0.0014 to +0.0019), better in 85 %
+  dra vs ulr_pp +0.0346 (+0.0330 to +0.0363), better in 97 %
+[region nlnew: PSNR difference, 1129 scenes, base 22.055]
+  ulr        vs base +0.3372 (+0.3070 to +0.3685), better in 81 %
+  dra        vs base +0.6022 (+0.5582 to +0.6472), better in 91 %
+  dra_blend  vs base +0.3600 (+0.3286 to +0.3936), better in 82 %
+  ulr_pp     vs base -2.1683 (-2.4056 to -1.9397), better in 38 %
+  dra_novirt vs base +0.6001 (+0.5567 to +0.6465), better in 90 %
+  dra vs ulr  +0.2651 (+0.2432 to +0.2870), better in 90 %
+[region lum: PSNR difference, 996 scenes, base 30.450]
+  ulr        vs base +0.3604 (+0.3070 to +0.4147), better in 72 %
+  dra        vs base +0.6218 (+0.5503 to +0.6970), better in 80 %
+  dra_blend  vs base +0.3975 (+0.3426 to +0.4566), better in 72 %
+  ulr_pp     vs base +0.3369 (+0.1193 to +0.5679), better in 68 %
+  dra_novirt vs base +0.6599 (+0.5875 to +0.7324), better in 83 %
+  dra vs ulr  +0.2613 (+0.2273 to +0.2960), better in 78 %
+[region rest: PSNR difference, 1220 scenes, base 26.449]
+  ulr        vs base +0.2515 (+0.2300 to +0.2742), better in 81 %
+  dra        vs base +0.4926 (+0.4569 to +0.5262), better in 90 %
+  dra_blend  vs base +0.2774 (+0.2548 to +0.3002), better in 84 %
+  ulr_pp     vs base -4.4190 (-4.6725 to -4.1736), better in 8 %
+  dra_novirt vs base +0.4867 (+0.4516 to +0.5210), better in 89 %
+  dra vs ulr  +0.2411 (+0.2222 to +0.2602), better in 89 %
+[region cov: PSNR difference, 1220 scenes, base 27.209]
+  ulr        vs base +0.2599 (+0.2346 to +0.2859), better in 77 %
+  dra        vs base +0.5096 (+0.4714 to +0.5470), better in 87 %
+  dra_blend  vs base +0.2950 (+0.2698 to +0.3221), better in 81 %
+  ulr_pp     vs base -0.8529 (-0.9597 to -0.7461), better in 32 %
+  dra_novirt vs base +0.5032 (+0.4640 to +0.5413), better in 86 %
+  dra vs ulr  +0.2497 (+0.2308 to +0.2700), better in 87 %
+[region nlcov: PSNR difference, 1008 scenes, base 22.920]
+  ulr        vs base +0.3856 (+0.3461 to +0.4296), better in 78 %
+  dra        vs base +0.6700 (+0.6164 to +0.7265), better in 89 %
+  dra_blend  vs base +0.4302 (+0.3878 to +0.4750), better in 80 %
+  ulr_pp     vs base -0.3256 (-0.4168 to -0.2350), better in 51 %
+  dra_novirt vs base +0.6620 (+0.6090 to +0.7198), better in 87 %
+  dra vs ulr  +0.2845 (+0.2595 to +0.3105), better in 87 %
+[region lumcov: PSNR difference, 990 scenes, base 32.233]
+  ulr        vs base +0.4242 (+0.3673 to +0.4878), better in 73 %
+  dra        vs base +0.7099 (+0.6335 to +0.7889), better in 80 %
+  dra_blend  vs base +0.4777 (+0.4175 to +0.5455), better in 74 %
+  ulr_pp     vs base -0.2681 (-0.4542 to -0.0881), better in 60 %
+  dra_novirt vs base +0.7611 (+0.6854 to +0.8395), better in 85 %
+  dra vs ulr  +0.2858 (+0.2507 to +0.3204), better in 77 %
+[region restcov: PSNR difference, 1220 scenes, base 27.112]
+  ulr        vs base +0.2338 (+0.2078 to +0.2615), better in 74 %
+  dra        vs base +0.4778 (+0.4409 to +0.5150), better in 85 %
+  dra_blend  vs base +0.2640 (+0.2374 to +0.2923), better in 78 %
+  ulr_pp     vs base -0.9665 (-1.0812 to -0.8576), better in 28 %
+  dra_novirt vs base +0.4714 (+0.4334 to +0.5100), better in 84 %
+  dra vs ulr  +0.2440 (+0.2240 to +0.2650), better in 86 %
+[matched excess |error| in the unsaturated non-Lambertian region, 1147 scenes; negative = smaller excess]
+  base       +0.01750
+  ulr        +0.01616  change -0.00135 (-0.00170 to -0.00103), -7.7 %
+  dra        +0.01535  change -0.00215 (-0.00261 to -0.00174), -12.3 %
+  dra_blend  +0.01599  change -0.00151 (-0.00190 to -0.00116), -8.6 %
+  ulr_pp     +0.01937  change +0.00186 (+0.00041 to +0.00327), +10.6 %
+  dra_novirt +0.01553  change -0.00198 (-0.00245 to -0.00157), -11.3 %
+[DRA map 'beta' on the target: mean in nlnew 0.1420, in rest 0.1219, larger in nlnew in 69 % of 1154 scenes]
+[DRA map 'virt' on the target: mean in nlnew 0.0379, in rest 0.0374, larger in nlnew in 43 % of 1154 scenes]
+[DRA map 'wshift' on the target: mean in nlnew 0.0691, in rest 0.0694, larger in nlnew in 45 % of 1154 scenes]

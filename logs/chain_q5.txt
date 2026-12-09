@@ -1,0 +1,58 @@
+== L_B32 done 01:32 "s_per_step": 0.076
+[image PSNR]
+  dra        27.1525  vs base +0.6351 (+0.5489 to +0.7261), better in 92 %
+  dra vs ulr +0.2757 (+0.2387 to +0.3136), better in 94 %
+[region nlcov: PSNR difference, 163 scenes, base 23.319]
+  dra        vs base +0.5903 (+0.4735 to +0.7241), better in 87 %
+  dra vs ulr  +0.2441 (+0.1961 to +0.2970), better in 87 %
+[region lumcov: PSNR difference, 157 scenes, base 32.867]
+  dra        vs base +0.6143 (+0.4357 to +0.8037), better in 74 %
+  dra vs ulr  +0.1981 (+0.0827 to +0.3029), better in 69 %
+[region restcov: PSNR difference, 200 scenes, base 27.211]
+  dra        vs base +0.4202 (+0.3341 to +0.5116), better in 86 %
+  dra vs ulr  +0.2081 (+0.1718 to +0.2473), better in 90 %
+[region nlnew: PSNR difference, 186 scenes, base 22.512]
+  dra        vs base +0.4915 (+0.4087 to +0.5790), better in 90 %
+  dra vs ulr  +0.2104 (+0.1748 to +0.2499), better in 87 %
+== L_B64 done 02:02 "s_per_step": 0.082
+[image PSNR]
+  dra        27.1363  vs base +0.6189 (+0.5358 to +0.7089), better in 94 %
+  dra vs ulr +0.2594 (+0.2231 to +0.2980), better in 93 %
+[region nlcov: PSNR difference, 163 scenes, base 23.319]
+  dra        vs base +0.5991 (+0.4864 to +0.7316), better in 87 %
+  dra vs ulr  +0.2529 (+0.2056 to +0.3047), better in 87 %
+[region lumcov: PSNR difference, 157 scenes, base 32.867]
+  dra        vs base +0.6239 (+0.4474 to +0.8128), better in 73 %
+  dra vs ulr  +0.2077 (+0.0967 to +0.3071), better in 73 %
+[region restcov: PSNR difference, 200 scenes, base 27.211]
+  dra        vs base +0.4001 (+0.3161 to +0.4875), better in 86 %
+  dra vs ulr  +0.1881 (+0.1504 to +0.2280), better in 85 %
+[region nlnew: PSNR difference, 186 scenes, base 22.512]
+  dra        vs base +0.4895 (+0.4084 to +0.5745), better in 89 %
+  dra vs ulr  +0.2084 (+0.1730 to +0.2476), better in 88 %
+12 cases; mean PSNR / LPIPS
+  MVSplat                      20.531 / 0.2020
+  ULR                          20.727 / 0.1971
+  dra_R                        21.490 / 0.1959
+  q_B32                        20.786 / 0.1975
+  L_B32                        20.924 / 0.1962
+  L_B64                        20.904 / 0.1959
+  ULR                          PSNR above MVSplat in 9 of 12 cases
+  dra_R                        PSNR above MVSplat in 10 of 12 cases
+  q_B32                        PSNR above MVSplat in 10 of 12 cases
+  L_B32                        PSNR above MVSplat in 11 of 12 cases
+  L_B64                        PSNR above MVSplat in 10 of 12 cases
+covered NL region (Marigold, A >= 0.95), 12 cases: mean PSNR difference to MVSplat
+  ULR                          +0.415 dB, above MVSplat in 6
+  dra_R                        +0.638 dB, above MVSplat in 11
+  q_B32                        +0.567 dB, above MVSplat in 11
+  L_B32                        +0.663 dB, above MVSplat in 12
+  L_B64                        +0.664 dB, above MVSplat in 12
+A = L_B64, B = L_B32; differences A - B on the 'dra' column
+=== random-origin scenes (n = 200) ===
+  image PSNR        -0.0162 (-0.0283 to -0.0049), better in 44 %
+  region nlnew      -0.0020 (-0.0174 to +0.0130), better in 53 % (186 scenes)
+  region lum        +0.0136 (-0.0255 to +0.0533), better in 52 % (157 scenes)
+  region rest       -0.0109 (-0.0216 to -0.0001), better in 44 % (200 scenes)
+  matched excess    +0.00002 (-0.00014 to +0.00022); negative = A has the smaller excess
+ALL DONE 02:03

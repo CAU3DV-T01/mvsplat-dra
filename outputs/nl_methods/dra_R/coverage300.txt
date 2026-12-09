@@ -1,0 +1,62 @@
+300 held-out scenes, 900 targets; coverage A of the frozen joint render
+mean pixel fraction per target: all 100.0 %, cov 49.5 %, part 49.6 %, hole 0.9 %, nlnew_cov 3.2 %, rest_cov 40.5 %, lum_cov 5.9 %, nlnew_notcov 3.4 %, nlnew_in_notcov 52.4 %
+
+[all: 300 scenes with >= 500 px; per-scene PSNR from summed squared error]
+  base 26.035  ulr 26.296  ulr_fill 21.201  dra_R 26.455  dra_L 26.443
+  ulr_fill - ulr      -5.0955 (-5.6161 to -4.5706), better in 6 %
+  dra_R    - ulr      +0.1588 (+0.0977 to +0.2354), better in 79 %
+  dra_R    - ulr_fill +5.2544 (+4.7658 to +5.7714), better in 97 %
+  dra_L    - ulr_fill +5.2423 (+4.7460 to +5.7415), better in 97 %
+  dra_R    - dra_L    +0.0121 (+0.0030 to +0.0210), better in 58 %
+[cov: 300 scenes with >= 500 px; per-scene PSNR from summed squared error]
+  base 27.216  ulr 27.466  ulr_fill 26.783  dra_R 27.513  dra_L 27.514
+  ulr_fill - ulr      -0.6833 (-0.8148 to -0.5575), better in 21 %
+  dra_R    - ulr      +0.0466 (+0.0253 to +0.0667), better in 72 %
+  dra_R    - ulr_fill +0.7299 (+0.5982 to +0.8679), better in 83 %
+  dra_L    - ulr_fill +0.7315 (+0.6067 to +0.8715), better in 83 %
+  dra_R    - dra_L    -0.0015 (-0.0162 to +0.0125), better in 54 %
+[part: 300 scenes with >= 500 px; per-scene PSNR from summed squared error]
+  base 25.455  ulr 25.721  ulr_fill 19.308  dra_R 25.829  dra_L 25.809
+  ulr_fill - ulr      -6.4122 (-6.9384 to -5.9038), better in 4 %
+  dra_R    - ulr      +0.1080 (+0.0824 to +0.1364), better in 74 %
+  dra_R    - ulr_fill +6.5202 (+6.0266 to +7.0314), better in 97 %
+  dra_L    - ulr_fill +6.5010 (+6.0210 to +7.0002), better in 97 %
+  dra_R    - dra_L    +0.0192 (+0.0089 to +0.0296), better in 59 %
+[hole: 123 scenes with >= 500 px; per-scene PSNR from summed squared error]
+  base 24.447  ulr 24.720  ulr_fill 11.809  dra_R 25.492  dra_L 25.441
+  ulr_fill - ulr      -12.9111 (-14.6365 to -11.1024), better in 15 %
+  dra_R    - ulr      +0.7718 (+0.3239 to +1.2377), better in 50 %
+  dra_R    - ulr_fill +13.6829 (+12.2103 to +15.0915), better in 89 %
+  dra_L    - ulr_fill +13.6321 (+12.1746 to +15.1109), better in 90 %
+  dra_R    - dra_L    +0.0507 (-0.0483 to +0.1520), better in 61 %
+[nlnew_cov: 243 scenes with >= 500 px; per-scene PSNR from summed squared error]
+  base 22.863  ulr 23.211  ulr_fill 22.840  dra_R 23.342  dra_L 23.322
+  ulr_fill - ulr      -0.3711 (-0.4924 to -0.2639), better in 43 %
+  dra_R    - ulr      +0.1316 (+0.1003 to +0.1660), better in 78 %
+  dra_R    - ulr_fill +0.5027 (+0.3882 to +0.6261), better in 73 %
+  dra_L    - ulr_fill +0.4825 (+0.3669 to +0.6047), better in 74 %
+  dra_R    - dra_L    +0.0202 (+0.0011 to +0.0388), better in 60 %
+[rest_cov: 300 scenes with >= 500 px; per-scene PSNR from summed squared error]
+  base 27.036  ulr 27.264  ulr_fill 26.472  dra_R 27.308  dra_L 27.295
+  ulr_fill - ulr      -0.7917 (-0.9379 to -0.6465), better in 20 %
+  dra_R    - ulr      +0.0437 (+0.0233 to +0.0630), better in 69 %
+  dra_R    - ulr_fill +0.8354 (+0.6852 to +0.9826), better in 84 %
+  dra_L    - ulr_fill +0.8233 (+0.6869 to +0.9789), better in 83 %
+  dra_R    - dra_L    +0.0121 (-0.0011 to +0.0255), better in 57 %
+[lum_cov: 243 scenes with >= 500 px; per-scene PSNR from summed squared error]
+  base 32.429  ulr 32.904  ulr_fill 32.701  dra_R 32.780  dra_L 33.031
+  ulr_fill - ulr      -0.2036 (-0.4599 to +0.0274), better in 68 %
+  dra_R    - ulr      -0.1246 (-0.2091 to -0.0400), better in 37 %
+  dra_R    - ulr_fill +0.0790 (-0.1897 to +0.3564), better in 39 %
+  dra_L    - ulr_fill +0.3300 (+0.0919 to +0.5914), better in 46 %
+  dra_R    - dra_L    -0.2510 (-0.3171 to -0.1866), better in 26 %
+[nlnew_notcov: 257 scenes with >= 500 px; per-scene PSNR from summed squared error]
+  base 21.834  ulr 22.136  ulr_fill 20.288  dra_R 22.399  dra_L 22.403
+  ulr_fill - ulr      -1.8482 (-2.3339 to -1.3984), better in 42 %
+  dra_R    - ulr      +0.2623 (+0.1975 to +0.3440), better in 84 %
+  dra_R    - ulr_fill +2.1105 (+1.6608 to +2.5727), better in 61 %
+  dra_L    - ulr_fill +2.1152 (+1.6797 to +2.5655), better in 61 %
+  dra_R    - dra_L    -0.0047 (-0.0242 to +0.0159), better in 52 %
+share of the total squared-error reduction ulr -> dra_R by region: cov 10 %, part 18 %, hole 73 %
+share of the total squared-error reduction ulr_fill -> dra_R by region: cov 2 %, part 88 %, hole 10 %
+share of the total squared-error reduction ulr -> ulr_fill by region: cov 1 %, part 93 %, hole 6 %

@@ -1,0 +1,9 @@
+==> ../logs/dra_R.log <==
+{"step": 19500, "minutes": 110.68, "s_per_step": 0.341, "train_loss": 0.0129, "train_base": 25.0729, "train_ulr": 25.3668, "train_dra": 25.5863, "train_beta": 0.0252, "train_virt": 0.0096, "train_w_shift": 0.0541, "val_base": 25.668, "val_ulr": 25.9761, "val_dra": 26.0961, "peak_gb": 1.64}
+{"step": 20000, "minutes": 111.37, "s_per_step": 0.334, "train_loss": 0.0132, "train_base": 24.7919, "train_ulr": 25.0941, "train_dra": 25.3176, "train_beta": 0.0256, "train_virt": 0.01, "train_w_shift": 0.0552, "val_base": 25.668, "val_ulr": 25.9761, "val_dra": 26.0922, "peak_gb": 1.64}
+saved /home/jongminlee/nl_final/repo/outputs/nl_methods/dra_R/dra.pt; peak GPU 1.64 GB; 111.4 min
+
+==> ../logs/dra_L.log <==
+{"step": 19500, "minutes": 109.48, "s_per_step": 0.337, "train_loss": 0.0129, "train_base": 25.0729, "train_ulr": 25.3668, "train_dra": 25.5667, "train_beta": 0.016, "train_virt": 0.0, "train_w_shift": 0.0622, "val_base": 25.668, "val_ulr": 25.9761, "val_dra": 26.0134, "peak_gb": 1.59}
+{"step": 20000, "minutes": 110.71, "s_per_step": 0.332, "train_loss": 0.0132, "train_base": 24.7919, "train_ulr": 25.0941, "train_dra": 25.2997, "train_beta": 0.016, "train_virt": 0.0, "train_w_shift": 0.0631, "val_base": 25.668, "val_ulr": 25.9761, "val_dra": 26.0126, "peak_gb": 1.59}
+saved /home/jongminlee/nl_final/repo/outputs/nl_methods/dra_L/dra.pt; peak GPU 1.59 GB; 110.8 min

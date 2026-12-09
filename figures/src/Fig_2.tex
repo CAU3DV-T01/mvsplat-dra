@@ -1,0 +1,206 @@
+% Figure 2: overview of DRA on top of the frozen MVSplat. Block diagram with abstract glyphs, Times New Roman.
+% Grid: 7 columns separated by the same gap (0.3 cm), 3 rows of the same height (1.2 cm) separated by 0.25 cm.
+% Colour code: blue = frozen MVSplat, orange = trained, white = no parameters, teal = context view 1, plum = context view 2.
+% Compile with xelatex.
+\documentclass[border=1pt]{standalone}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{frzfill}{RGB}{222,239,252}
+\definecolor{frzline}{RGB}{105,160,214}
+\definecolor{frzglyph}{RGB}{170,205,238}
+\definecolor{snow}{RGB}{45,118,192}
+\definecolor{trnfill}{RGB}{255,236,214}
+\definecolor{trnline}{RGB}{226,128,38}
+\definecolor{flameO}{RGB}{238,98,28}
+\definecolor{flameY}{RGB}{255,196,40}
+\definecolor{opline}{RGB}{125,125,125}
+\definecolor{arr}{RGB}{80,80,80}
+\definecolor{fmap}{RGB}{243,170,100}
+\definecolor{fmapd}{RGB}{214,110,30}
+\definecolor{vA}{RGB}{0,150,160}   % context view 1
+\definecolor{vB}{RGB}{196,78,150}  % context view 2
+
+% snowflake: centre (#1,#2), radius #3 cm
+\newcommand{\snowflake}[3]{\begin{scope}[shift={(#1,#2)},scale=#3]
+  \foreach \a in {90,150,210,270,330,390} {
+    \draw[snow,line width=0.75pt,line cap=round] (0,0) -- (\a:1);
+    \draw[snow,line width=0.6pt,line cap=round] (\a:0.55) -- ++(\a+45:0.38);
+    \draw[snow,line width=0.6pt,line cap=round] (\a:0.55) -- ++(\a-45:0.38);}
+\end{scope}}
+% flame: centre (#1,#2), half height #3 cm
+\newcommand{\flame}[3]{\begin{scope}[shift={(#1,#2)},scale=#3]
+  \fill[flameO] (0,-1) .. controls (-0.8,-1) and (-0.9,-0.25) .. (-0.55,0.2) .. controls (-0.35,0.5) and (-0.3,0.75) .. (-0.12,1.0)
+    .. controls (0.02,0.65) and (0.22,0.55) .. (0.3,0.32) .. controls (0.42,0.48) and (0.47,0.58) .. (0.52,0.72)
+    .. controls (0.85,0.2) and (0.8,-1) .. (0,-1) -- cycle;
+  \fill[flameY] (0,-1) .. controls (-0.42,-1) and (-0.48,-0.5) .. (-0.26,-0.18) .. controls (-0.15,-0.02) and (-0.05,0.12) .. (0.0,0.32)
+    .. controls (0.12,0.05) and (0.36,-0.1) .. (0.36,-0.47) .. controls (0.36,-0.8) and (0.2,-1) .. (0,-1) -- cycle;
+\end{scope}}
+% camera glyph: centre (#1,#2), scale #3
+\newcommand{\cam}[3]{\begin{scope}[shift={(#1,#2)},scale=#3]
+  \draw[line width=0.6pt,fill=white,rounded corners=0.3pt] (-0.55,-0.36) rectangle (0.25,0.36);
+  \draw[line width=0.6pt,fill=white] (0.25,-0.1) -- (0.62,-0.33) -- (0.62,0.33) -- (0.25,0.1) -- cycle;
+\end{scope}}
+% U-Net feature map: centre x #1, centre y #2, height #3, colour #4 (two thin bars, as in the usual U-Net figure)
+\newcommand{\fm}[4]{\fill[#4,draw=fmapd,line width=0.3pt] (#1-0.075,#2-#3/2) rectangle (#1-0.015,#2+#3/2);
+  \fill[#4,draw=fmapd,line width=0.3pt] (#1+0.015,#2-#3/2) rectangle (#1+0.075,#2+#3/2);}
+
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  >={Stealth[length=1.6mm,width=1.3mm]},
+  sub/.style={draw=frzline,fill=white,rounded corners=1.5pt,line width=0.5pt},
+  op/.style={draw=opline,fill=white,rounded corners=2pt,line width=0.6pt},
+  lab/.style={font=\footnotesize,anchor=west,inner sep=0,align=left},
+  blab/.style={font=\footnotesize\bfseries,anchor=west,inner sep=0,align=left},
+  a/.style={->,draw=arr,line width=0.75pt},
+  l/.style={draw=arr,line width=0.75pt},
+  ua/.style={-{Stealth[length=1.1mm,width=1.0mm]},draw=fmapd,line width=0.55pt},
+  sk/.style={-{Stealth[length=1.1mm,width=1.0mm]},draw=opline,line width=0.5pt},
+  ta/.style={->,draw=trnline,line width=0.8pt,dashed},
+  tag/.style={anchor=south west,fill=white,fill opacity=0.85,text opacity=1,inner sep=1.2pt,font=\footnotesize},
+  img/.style={inner sep=0,anchor=center}]
+
+% ================================================================ column 0: inputs (x 0 to 1.2)
+\node[img] (c1) at (0.6,3.5) {\includegraphics[width=1.2cm]{../img/11357e0934f26aed_94/ctx1.png}};
+\draw[vA,line width=1.1pt] (c1.south west) rectangle (c1.north east);
+\node[tag,text=vA,font=\footnotesize\bfseries] at (c1.south west) {View 1};
+\node[img] (c2) at (0.6,2.05) {\includegraphics[width=1.2cm]{../img/11357e0934f26aed_94/ctx2.png}};
+\draw[vB,line width=1.1pt] (c2.south west) rectangle (c2.north east);
+\node[tag,text=vB,font=\footnotesize\bfseries] at (c2.south west) {View 2};
+\cam{0.62}{0.82}{0.42}
+\node[font=\footnotesize,align=center,anchor=north,inner sep=0] at (0.6,0.55) {Target\\[-1pt]pose};
+
+% ================================================================ column 1: frozen MVSplat (x 1.5 to 4.0)
+\draw[draw=frzline,fill=frzfill,rounded corners=3pt,line width=0.7pt] (1.5,0) rectangle (4.0,4.1);
+\node[font=\small\bfseries,anchor=west,inner sep=0] at (1.66,3.79) {MVSplat};
+\snowflake{3.68}{3.79}{0.17}
+\draw[sub] (1.62,2.52) rectangle (3.88,3.47);
+\draw[sub] (1.62,1.32) rectangle (3.88,2.27);
+\draw[sub] (1.62,0.12) rectangle (3.88,1.07);
+% encoder glyph: feature pyramid
+\foreach \s/\o in {0.34/-0.07,0.27/0.0,0.2/0.07} {
+  \draw[fill=frzglyph,draw=frzline,line width=0.4pt] (1.93+\o-\s/2,3.0-\o-\s/2) rectangle (1.93+\o+\s/2,3.0-\o+\s/2);}
+\node[lab] at (2.22,3.0) {Encoder};
+% cost-volume glyph: stacked depth planes
+\foreach \o in {-0.08,0.0,0.08} {
+  \draw[fill=frzglyph,draw=frzline,line width=0.4pt,fill opacity=0.9]
+    (1.79+\o,1.68+\o) -- (2.0+\o,1.68+\o) -- (2.09+\o,1.84+\o) -- (1.88+\o,1.84+\o) -- cycle;}
+\node[lab] at (2.22,1.795) {Cost volume};
+% Gaussian glyph
+\foreach \dx/\dy/\r in {-0.07/0.05/30,0.07/-0.06/-20,0.05/0.09/75} {
+  \fill[snow,opacity=0.5,rotate around={\r:(1.93+\dx,0.595+\dy)}] (1.93+\dx,0.595+\dy) ellipse (0.14 and 0.06);}
+\node[lab] at (2.22,0.595) {3D Gaussians};
+\draw[a] (2.75,2.52) -- (2.75,2.27);
+\draw[a] (2.75,1.32) -- (2.75,1.07);
+% inputs into MVSplat, and a branch of both images to the surface lookup
+\draw[a] (c1.east) -- (1.5,3.5);
+\draw[a] (c2.east) -- (1.5,2.05);
+\fill[arr] (1.35,3.5) circle (0.04);
+\fill[arr] (1.35,2.05) circle (0.04);
+\draw[l] (1.35,3.5) -- (1.35,-0.25) -- (5.3,-0.25);
+
+% ================================================================ column 2: renderers at the target camera (x 4.3 to 6.3)
+\draw[op] (4.3,2.9) rectangle (6.3,4.1);
+\draw[op] (4.3,1.45) rectangle (6.3,2.65);
+\draw[op] (4.3,0) rectangle (6.3,1.2);
+\cam{6.1}{3.95}{0.13}
+\cam{6.1}{2.5}{0.13}
+\cam{6.1}{1.05}{0.13}
+% rasterize glyph: Gaussians splatted into one frame
+\draw[draw=opline,fill=white,line width=0.5pt] (4.47,3.3) rectangle (4.87,3.7);
+\foreach \dx/\dy/\r/\c in {-0.08/0.06/30/snow,0.07/-0.05/-20/snow,0.04/0.1/75/snow} {
+  \fill[\c,opacity=0.5,rotate around={\r:(4.67+\dx,3.5+\dy)}] (4.67+\dx,3.5+\dy) ellipse (0.11 and 0.05);}
+\node[blab] at (5.0,3.5) {Rasterize};
+% per-view rasterize glyph: one layer per context view
+\draw[draw=vA,fill=vA!20,line width=0.7pt] (4.45,2.0) rectangle (4.79,2.34);
+\draw[draw=vB,fill=vB!20,line width=0.7pt] (4.55,1.76) rectangle (4.89,2.1);
+\node[blab] at (5.0,2.05) {Per-view\\[-1pt]rasterize};
+% surface-lookup glyph: target ray hits the surface, the point is projected into both views
+\draw[opline,line width=1.1pt] (4.42,0.42) -- (4.92,0.42);
+\draw[vA,line width=0.6pt] (4.67,0.42) -- (4.48,0.82);
+\draw[vB,line width=0.6pt] (4.67,0.42) -- (4.86,0.82);
+\fill[vA] (4.48,0.82) circle (0.045);
+\fill[vB] (4.86,0.82) circle (0.045);
+\draw[->,arr,line width=0.6pt] (4.67,0.92) -- (4.67,0.45);
+\fill[black] (4.67,0.42) circle (0.03);
+\node[blab] at (5.0,0.6) {Surface\\[-1pt]lookup};
+% Gaussians to both renderers; per-view depth to the lookup; images to the lookup
+\draw[l] (3.88,0.595) -- (4.13,0.595) -- (4.13,3.5);
+\fill[arr] (4.13,2.05) circle (0.04);
+\draw[a] (4.13,3.5) -- (4.3,3.5);
+\draw[a] (4.13,2.05) -- (4.3,2.05);
+\draw[a] (5.3,1.45) -- (5.3,1.2);
+\draw[a] (5.3,-0.25) -- (5.3,0);
+
+% ================================================================ column 3: baseline output and target-view buffers (x 6.6 to 8.2)
+\node[img] (mv) at (7.475,3.5) {\includegraphics[width=1.2cm]{../img/11357e0934f26aed_94/mvsplat_plain.png}};
+\node[tag] at (mv.south west) {MVSplat};
+\draw[a] (6.3,3.5) -- (mv.west);
+\foreach \o in {0.16,0.08} {\draw[op,line width=0.5pt] (6.6+\o,0+\o) rectangle (8.35+\o,2.49+\o);}
+\draw[op] (6.6,0) rectangle (8.35,2.49);
+% buffer glyph: channels of the buffers (per-view colours, lookups, weights, depth)
+\foreach \i/\j/\c in {0/0/vA!35,1/0/vB!35,2/0/black!12,0/1/vA!65,1/1/vB!65,2/1/black!30,0/2/vA!15,1/2/vB!15,2/2/black!50} {
+  \fill[\c,draw=white,line width=0.6pt] (6.98+\i*0.33,1.9-\j*0.33) rectangle (7.31+\i*0.33,2.23-\j*0.33);}
+\node[font=\footnotesize\bfseries,align=center] at (7.475,0.55) {Target-view\\[-1pt]buffers};
+\draw[a] (6.3,2.05) -- (6.6,2.05);
+\draw[a] (6.3,0.6) -- (6.6,0.6);
+
+\begin{scope}[xshift=0.31cm]
+% ================================================================ column 4: trained U-Net (x 8.5 to 10.8)
+\draw[draw=trnline,fill=trnfill,rounded corners=3pt,line width=0.7pt] (8.5,0) rectangle (10.8,2.65);
+\flame{8.8}{2.33}{0.15}
+\node[font=\footnotesize\bfseries,anchor=west,inner sep=0] at (9.0,2.33) {DRA U-Net};
+\fm{8.85}{1.45}{0.75}{fmap}
+\fm{9.25}{0.85}{0.5}{fmap}
+\fm{9.65}{0.42}{0.3}{fmapd!80}
+\fm{10.05}{0.85}{0.5}{fmap}
+\fm{10.45}{1.45}{0.75}{fmap}
+\draw[ua] (8.85,1.07) -- (9.18,1.0);
+\draw[ua] (9.25,0.6) -- (9.57,0.5);
+\draw[ua] (9.73,0.5) -- (10.05,0.6);
+\draw[ua] (10.12,1.0) -- (10.45,1.07);
+\draw[sk] (8.925,1.45) -- (10.375,1.45);
+\draw[sk] (9.325,0.85) -- (9.975,0.85);
+\draw[a] (8.2,1.45) -- (8.775,1.45);
+% legend
+\snowflake{8.66}{3.75}{0.13}  \node[lab] at (8.88,3.75) {Frozen};
+\flame{8.66}{3.28}{0.14}      \node[lab] at (8.88,3.28) {Trained};
+
+% ================================================================ column 5: compositor (x 11.1 to 13.2)
+\draw[op] (11.1,0) rectangle (13.2,2.65);
+\node[font=\footnotesize\bfseries] at (12.15,2.33) {Compose};
+\draw[a] (10.525,1.45) -- (11.1,1.45);
+% re-weight glyph: one weight per view
+\draw[opline,line width=0.5pt] (11.25,1.42) -- (11.67,1.42);
+\fill[vA] (11.33,1.42) rectangle (11.44,1.78);
+\fill[vB] (11.49,1.42) rectangle (11.6,1.6);
+\node[lab] at (11.82,1.6) {Re-weight};
+% select glyph: candidate colours, one chosen
+\fill[black!25] (11.24,0.88) rectangle (11.36,1.0);
+\fill[vA!70] (11.4,0.88) rectangle (11.52,1.0);
+\fill[vB!70] (11.56,0.88) rectangle (11.68,1.0);
+\draw[black,line width=0.7pt] (11.37,0.85) rectangle (11.55,1.03);
+\node[lab] at (11.82,0.94) {Select};
+% gate glyph: slider
+\draw[opline,line width=1.2pt,line cap=round] (11.27,0.33) -- (11.65,0.33);
+\draw[fill=white,draw=black,line width=0.6pt] (11.36,0.33) circle (0.06);
+\node[lab] at (11.82,0.33) {Gate};
+% buffers bypass the U-Net into the compositor
+\draw[l] (7.165,0) -- (7.165,-0.25) -- (12.15,-0.25);
+\draw[a] (12.15,-0.25) -- (12.15,0);
+
+% ================================================================ column 6: output, ground truth and loss (x 13.5 to 16.15)
+\node[img] (ours) at (14.825,1.325) {\includegraphics[width=2.65cm]{../img/11357e0934f26aed_94/dra_plain.png}};
+\node[tag,font=\footnotesize\bfseries] at (ours.south west) {Ours};
+\draw[a] (13.2,1.45) -- (13.5,1.45);
+\node[img] (gt) at (15.55,3.5) {\includegraphics[width=1.2cm]{../img/11357e0934f26aed_94/gt_plain.png}};
+\node[tag] at (gt.south west) {GT};
+\draw[draw=trnline,dashed,fill=white,rounded corners=2pt,line width=0.7pt] (11.1,3.1) rectangle (13.2,3.9);
+\node[font=\footnotesize\bfseries] at (12.15,3.5) {Loss};
+\draw[ta] (14.95,3.62) -- (13.2,3.62);
+\draw[ta] (14.1,2.65) -- (14.1,3.32) -- (13.2,3.32);
+\draw[ta] (11.1,3.5) -- (10.45,3.5) -- (10.45,2.65);
+\end{scope}
+\end{tikzpicture}
+\end{document}

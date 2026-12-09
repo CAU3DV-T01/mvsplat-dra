@@ -1,0 +1,20 @@
+80 scenes (random origin, unsaturated non-Lambertian share of the middle target >= 0.1); mean share 0.243
+held-out middle target: difference to the released model, mean over scenes (95 % interval)
+[image PSNR: base 24.181]
+  ulr      +0.1551 (+0.0804 to +0.2552), better in 74 %
+  xlay     -0.0788 (-0.1415 to -0.0183), better in 36 %
+[non-Lambertian region PSNR: base 22.214]
+  ulr      +0.1343 (+0.0822 to +0.1963), better in 72 %
+  xlay     -0.1740 (-0.2879 to -0.0734), better in 29 %
+[rest region PSNR: base 24.932]
+  ulr      +0.1543 (+0.0673 to +0.2611), better in 69 %
+  xlay     -0.0280 (-0.0930 to +0.0313), better in 54 %
+[matched excess in the non-Lambertian region: base +0.01141; negative change = smaller excess]
+  ulr      change +0.00003 (-0.00088 to +0.00128), +0.2 %
+  xlay     change +0.00013 (-0.00079 to +0.00104), +1.2 %
+[fitted outer targets, PSNR: base 29.037]
+  xlay     29.548 (+0.511)
+[fitted xlay_gate: mean over non-Lambertian context pixels 0.1497, over the rest 0.1506; larger in non-Lambertian pixels in 46 % of scenes]
+[fitted xlay_beta: mean over non-Lambertian context pixels 0.0361, over the rest 0.0042; larger in non-Lambertian pixels in 99 % of scenes]
+[fitted xlay_m: mean over non-Lambertian context pixels 2.0645, over the rest 2.0116; larger in non-Lambertian pixels in 82 % of scenes]
+[fitted xlay_m_weighted: mean over non-Lambertian context pixels 2.2183]

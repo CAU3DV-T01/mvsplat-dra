@@ -1,0 +1,51 @@
+# Data, weights and the training cache are not part of the repository. The README says how to obtain them.
+/datasets/
+/checkpoints/
+/downloads/
+
+# Run outputs: only small result files (summaries, comparisons, profiles, training curves, per-case tables) are kept.
+# Images, checkpoints of the adapter (dra.pt), caches and per-pixel region tables stay local.
+/outputs/*
+!/outputs/nl_methods/
+/outputs/nl_methods/*
+!/outputs/nl_methods/*/
+/outputs/nl_methods/*/*
+!/outputs/nl_methods/*/*/
+/outputs/nl_methods/*/*/*
+!/outputs/nl_methods/*/*.txt
+!/outputs/nl_methods/*/*.jsonl
+!/outputs/nl_methods/*/*.csv
+!/outputs/nl_methods/*/*/*.csv
+/outputs/nl_methods/*/regions.csv
+/outputs/nl_methods/*/targets.csv
+!/outputs/nl_methods/dra_F/targets.csv
+!/outputs/nl_methods/dra_FL/targets.csv
+
+# Logs: text logs of the runs are kept; build logs are not.
+/logs/dgr_build.log
+
+# Figure build: renders contain RE10K frames, and the PDFs and generated TikZ are build outputs.
+/figures/img/
+/figures/*.pdf
+/figures/src/*.pdf
+/figures/src/Fig_1*.tex
+/figures/src/Fig_3.tex
+/figures/src/Fig_4.tex
+/figures/src/Fig_A1.tex
+/figures/src/*.aux
+/figures/src/*.log
+
+# Presentation material (slides, scripts) is kept outside the repository.
+/*.pptx
+/*.pdf
+/image.png
+/notes/*presentation_script*.md
+/notes/*.zip
+
+# Python, editors, files that Windows adds when a download is copied into WSL
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*:Zone.Identifier

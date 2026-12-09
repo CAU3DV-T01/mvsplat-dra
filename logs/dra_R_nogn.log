@@ -1,0 +1,23 @@
+3402 training samples from 1134 scenes, 32 validation samples
+/home/jongminlee/dwm/envs/dwm/lib/python3.12/site-packages/hydra/_internal/defaults_list.py:251: UserWarning: In 'main': Defaults list is missing `_self_`. See https://hydra.cc/docs/1.2/upgrades/1.0_to_1.1/default_composition_order for more information
+  warnings.warn(msg, UserWarning)
+/home/jongminlee/nl_final/repo/analysis/nl_common.py:61: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  state = torch.load(REPO / "checkpoints/re10k.ckpt", map_location="cpu")["state_dict"]
+DRA (R): 473,870 parameters, 61 input channels
+/home/jongminlee/dwm/envs/dwm/lib/python3.12/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/jongminlee/dwm/envs/dwm/lib/python3.12/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/home/jongminlee/nl_final/venv/lib/python3.12/site-packages/lpips/lpips.py:107: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  self.load_state_dict(torch.load(model_path, map_location='cpu'), strict=False)
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:276: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  f = torch.from_numpy(np.ascontiguousarray(frames[i])).to(DEV).float() / 255
+/home/jongminlee/dwm/envs/dwm/lib/python3.12/site-packages/torch/functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /pytorch/aten/src/ATen/native/TensorShape.cpp:4381.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+{"step": 0, "val_base": 25.66801953315735, "val_ulr": 25.97614312171936, "val_dra": 25.992109835147858}
+{"step": 500, "minutes": 1.42, "s_per_step": 0.17, "train_loss": 0.0151, "train_base": 25.1976, "train_ulr": 25.487, "train_dra": 24.8867, "train_beta": 0.0119, "train_virt": 0.0078, "train_w_shift": 0.1708, "val_base": 25.668, "val_ulr": 25.9761, "val_dra": 24.1491, "peak_gb": 1.47}
+{"step": 1000, "minutes": 2.66, "s_per_step": 0.16, "train_loss": 0.0188, "train_base": 24.9157, "train_ulr": 25.1929, "train_dra": 23.4978, "train_beta": 0.0, "train_virt": 0.0, "train_w_shift": 0.4626, "val_base": 25.668, "val_ulr": 25.9761, "val_dra": 24.1491, "peak_gb": 1.47}
+{"step": 1500, "minutes": 3.91, "s_per_step": 0.156, "train_loss": 0.019, "train_base": 24.766, "train_ulr": 25.0479, "train_dra": 23.3791, "train_beta": 0.0, "train_virt": 0.0, "train_w_shift": 0.4616, "val_base": 25.668, "val_ulr": 25.9761, "val_dra": 24.1491, "peak_gb": 1.47}
+{"step": 2000, "minutes": 5.15, "s_per_step": 0.154, "train_loss": 0.0184, "train_base": 25.0257, "train_ulr": 25.3469, "train_dra": 23.6527, "train_beta": 0.0, "train_virt": 0.0, "train_w_shift": 0.4629, "val_base": 25.668, "val_ulr": 25.9761, "val_dra": 24.1491, "peak_gb": 1.47}
+{"step": 2500, "minutes": 6.39, "s_per_step": 0.153, "train_loss": 0.0173, "train_base": 25.2792, "train_ulr": 25.5498, "train_dra": 23.8681, "train_beta": 0.0, "train_virt": 0.0, "train_w_shift": 0.4758, "val_base": 25.668, "val_ulr": 25.9761, "val_dra": 24.1491, "peak_gb": 1.47}
+Terminated

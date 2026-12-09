@@ -1,0 +1,6 @@
+CASES (12 targets, patch 16): base 20.531  base_nlcov 19.771  ulr 20.727  ulr_nlcov 20.185  or_R 22.131  or_R_nlcov 20.735  or_RD 22.184  or_RD_nlcov 20.719
+   or_R - base on nlcov: +0.964 dB (12 targets)
+   or_RD - base on nlcov: +0.948 dB (12 targets)
+HELDOUT (120 targets, patch 16): base 26.078  base_nlcov 22.945  ulr 26.405  ulr_nlcov 23.367  or_R 28.005  or_R_nlcov 24.624  or_RD 28.072  or_RD_nlcov 24.714
+   or_R - base on nlcov: +1.679 dB (83 targets)
+   or_RD - base on nlcov: +1.769 dB (83 targets)

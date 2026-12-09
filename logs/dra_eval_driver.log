@@ -1,0 +1,8 @@
+A = dra_R, B = dra_L; differences A - B on the 'dra' column
+=== random-origin scenes (n = 1220) ===
+  image PSNR        +0.0164 (+0.0114 to +0.0215), better in 62 %
+  region nlnew      +0.0014 (-0.0072 to +0.0097), better in 55 % (1129 scenes)
+  region lum        -0.1904 (-0.2173 to -0.1638), better in 26 % (996 scenes)
+  region rest       +0.0226 (+0.0171 to +0.0280), better in 65 % (1220 scenes)
+  matched excess    +0.00002 (-0.00008 to +0.00014); negative = A has the smaller excess
+saved /home/jongminlee/nl_final/repo/outputs/nl_methods/dra_R/curves.png

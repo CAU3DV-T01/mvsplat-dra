@@ -1,0 +1,7 @@
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:244: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+250 scenes, 750 samples, 0.7 min
+500 scenes, 1500 samples, 1.4 min
+750 scenes, 2250 samples, 2.2 min
+1000 scenes, 3000 samples, 2.9 min
+cache: 1166 scenes, 3498 samples in 3.5 min -> /home/jongminlee/nl_final/repo/outputs/nl_methods/dra_cache_test

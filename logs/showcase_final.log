@@ -1,0 +1,26 @@
+/home/jongminlee/dwm/envs/dwm/lib/python3.12/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/jongminlee/dwm/envs/dwm/lib/python3.12/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/home/jongminlee/nl_final/venv/lib/python3.12/site-packages/lpips/lpips.py:107: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  self.load_state_dict(torch.load(model_path, map_location='cpu'), strict=False)
+/home/jongminlee/dwm/envs/dwm/lib/python3.12/site-packages/hydra/_internal/defaults_list.py:251: UserWarning: In 'main': Defaults list is missing `_self_`. See https://hydra.cc/docs/1.2/upgrades/1.0_to_1.1/default_composition_order for more information
+  warnings.warn(msg, UserWarning)
+/home/jongminlee/nl_final/repo/analysis/nl_common.py:61: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  state = torch.load(REPO / "checkpoints/re10k.ckpt", map_location="cpu")["state_dict"]
+/home/jongminlee/nl_final/repo/analysis/nl_dra.py:344: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  ck = torch.load(Path(out_dir) / "dra.pt", map_location="cpu")
+/home/jongminlee/dwm/envs/dwm/lib/python3.12/site-packages/hydra/_internal/defaults_list.py:251: UserWarning: In 'main': Defaults list is missing `_self_`. See https://hydra.cc/docs/1.2/upgrades/1.0_to_1.1/default_composition_order for more information
+  warnings.warn(msg, UserWarning)
+/home/jongminlee/nl_final/repo/analysis/nl_dra.py:791: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/dwm/envs/dwm/lib/python3.12/site-packages/torch/functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /pytorch/aten/src/ATen/native/TensorShape.cpp:4381.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+{'case': '53b1b930bfa3659f:84', 'seen': False, 'nl_px': 2300, 'psnr_mvsplat': 24.194, 'psnr_dra': 26.122, 'lpips_mvsplat': 0.13, 'lpips_dra': 0.094, 'nl_mvsplat': 20.256, 'nl_dra': 22.586, 'rest_mvsplat': 24.931, 'rest_dra': 26.27, 'box1': '32,8,64', 'box1_mvsplat': 21.914, 'box1_dra': 26.073}
+{'case': '44be029ec85609c5:74', 'seen': False, 'nl_px': 7261, 'psnr_mvsplat': 21.676, 'psnr_dra': 23.303, 'lpips_mvsplat': 0.094, 'lpips_dra': 0.082, 'nl_mvsplat': 19.522, 'nl_dra': 19.714, 'rest_mvsplat': 22.206, 'rest_dra': 24.064, 'box1': '56,80,64', 'box1_mvsplat': 21.66, 'box1_dra': 26.11}
+{'case': 'ab4b0f227cf2346f:7', 'seen': False, 'nl_px': 3961, 'psnr_mvsplat': 30.54, 'psnr_dra': 33.183, 'lpips_mvsplat': 0.074, 'lpips_dra': 0.064, 'nl_mvsplat': 24.118, 'nl_dra': 32.015, 'rest_mvsplat': 31.3, 'rest_dra': 34.143, 'box1': '4,68,64', 'box1_mvsplat': 21.39, 'box1_dra': 25.97}
+{'case': '39e5f256790c3343:19', 'seen': False, 'nl_px': 15825, 'psnr_mvsplat': 29.417, 'psnr_dra': 30.633, 'lpips_mvsplat': 0.061, 'lpips_dra': 0.047, 'nl_mvsplat': 29.996, 'nl_dra': 33.177, 'rest_mvsplat': 29.922, 'rest_dra': 30.429, 'box1': '188,176,64', 'box1_mvsplat': 26.893, 'box1_dra': 32.793}
+{'case': 'b62fcc6856e45647:105', 'seen': False, 'nl_px': 11359, 'psnr_mvsplat': 24.738, 'psnr_dra': 27.397, 'lpips_mvsplat': 0.111, 'lpips_dra': 0.086, 'nl_mvsplat': 22.587, 'nl_dra': 28.31, 'rest_mvsplat': 27.118, 'rest_dra': 29.537, 'box1': '140,84,64', 'box1_mvsplat': 20.975, 'box1_dra': 27.672, 'box2': '76,96,64', 'box2_mvsplat': 22.638, 'box2_dra': 28.154}
+{'case': '9634f21a9a41a049:13', 'seen': False, 'nl_px': 2830, 'psnr_mvsplat': 34.148, 'psnr_dra': 40.092, 'lpips_mvsplat': 0.039, 'lpips_dra': 0.011, 'nl_mvsplat': 27.046, 'nl_dra': 35.543, 'rest_mvsplat': 37.46, 'rest_dra': 40.076, 'box1': '84,180,64', 'box1_mvsplat': 29.839, 'box1_dra': 36.174}
+done ../outputs/nl_methods/showcase_final
+EXIT 0

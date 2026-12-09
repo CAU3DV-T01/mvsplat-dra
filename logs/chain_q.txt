@@ -1,0 +1,33 @@
+== q_R () done 00:04
+  dra        26.9385  vs base +0.4210 (+0.3453 to +0.5077), better in 88 %
+  dra vs ulr +0.0616 (+0.0136 to +0.1302), better in 58 %
+  dra        vs base +0.4149 (+0.3289 to +0.5162), better in 89 %
+  dra        vs base +0.5206 (+0.3893 to +0.6678), better in 80 %
+== q_gain (--gain) done 00:11
+  dra        26.9022  vs base +0.3848 (+0.3067 to +0.4717), better in 85 %
+  dra vs ulr +0.0254 (-0.0318 to +0.0977), better in 52 %
+  dra        vs base +0.4282 (+0.3402 to +0.5324), better in 91 %
+  dra        vs base +0.2488 (+0.0944 to +0.4199), better in 56 %
+== q_sel (--sel_ce 0.01) done 00:18
+  dra        26.9613  vs base +0.4439 (+0.3687 to +0.5222), better in 84 %
+  dra vs ulr +0.0844 (+0.0370 to +0.1319), better in 62 %
+  dra        vs base +0.4890 (+0.4119 to +0.5680), better in 90 %
+  dra        vs base +0.3435 (+0.1649 to +0.5172), better in 65 %
+== q_ch48 (--ch 48) done 00:24
+  dra        26.9407  vs base +0.4233 (+0.3441 to +0.5116), better in 87 %
+  dra vs ulr +0.0639 (+0.0139 to +0.1334), better in 58 %
+  dra        vs base +0.4217 (+0.3320 to +0.5298), better in 87 %
+  dra        vs base +0.5248 (+0.3801 to +0.6841), better in 76 %
+  ULR                          20.727 / 0.1971
+  dra_R                        21.490 / 0.1959
+  q_R                          21.375 / 0.1978
+  q_gain                       21.347 / 0.1981
+  q_sel                        20.825 / 0.1991
+  q_ch48                       21.328 / 0.1980
+  ULR                          PSNR above MVSplat in 9 of 12 cases
+  dra_R                        PSNR above MVSplat in 10 of 12 cases
+  q_R                          PSNR above MVSplat in 11 of 12 cases
+  q_gain                       PSNR above MVSplat in 11 of 12 cases
+  q_sel                        PSNR above MVSplat in 10 of 12 cases
+  q_ch48                       PSNR above MVSplat in 11 of 12 cases
+ALL DONE 00:25

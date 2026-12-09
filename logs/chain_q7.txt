@@ -1,0 +1,22 @@
+== L_A32 done 02:46
+[image PSNR]
+  dra        27.1867  vs base +0.6693 (+0.5746 to +0.7713), better in 92 %
+  dra vs ulr +0.3098 (+0.2636 to +0.3582), better in 92 %
+[region nlcov: PSNR difference, 163 scenes, base 23.319]
+  dra        vs base +0.6053 (+0.4837 to +0.7417), better in 86 %
+  dra vs ulr  +0.2591 (+0.1970 to +0.3283), better in 85 %
+[region lumcov: PSNR difference, 157 scenes, base 32.867]
+  dra        vs base +0.7153 (+0.5316 to +0.9143), better in 75 %
+  dra vs ulr  +0.2990 (+0.1974 to +0.4003), better in 75 %
+[region nlnew: PSNR difference, 186 scenes, base 22.512]
+  dra        vs base +0.5161 (+0.4253 to +0.6101), better in 89 %
+  dra vs ulr  +0.2351 (+0.1870 to +0.2927), better in 89 %
+A = L_A32, B = L_B32; differences A - B on the 'dra' column
+=== random-origin scenes (n = 200) ===
+  image PSNR        +0.0342 (+0.0112 to +0.0580), better in 56 %
+  region nlnew      +0.0247 (-0.0090 to +0.0607), better in 57 % (186 scenes)
+  region lum        +0.0896 (+0.0409 to +0.1396), better in 64 % (157 scenes)
+  region rest       +0.0130 (-0.0074 to +0.0353), better in 54 % (200 scenes)
+  matched excess    +0.00001 (-0.00020 to +0.00022); negative = A has the smaller excess
+val dra-ulr: 0k:+0.014 2k:+0.041 4k:+0.057 6k:+0.103 8k:+0.114 10k:+0.155 12k:+0.203 14k:+0.204 16k:+0.215 18k:+0.231 20k:+0.231
+ALL DONE 02:46

@@ -1,0 +1,33 @@
+80 scenes (random origin, unsaturated non-Lambertian share of the middle target >= 0.1); mean share 0.243
+held-out middle target: difference to the released model, mean over scenes (95 % interval)
+[image PSNR: base 24.181]
+  ulr      +0.1551 (+0.0804 to +0.2552), better in 74 %
+  generic  +2.7777 (+1.9784 to +3.6446), better in 81 %
+  generic+veil +2.4409 (+1.6771 to +3.2717), better in 76 %
+  generic+lobe +2.9159 (+2.0771 to +3.7681), better in 81 %
+[non-Lambertian region PSNR: base 22.214]
+  ulr      +0.1343 (+0.0834 to +0.1938), better in 72 %
+  generic  +2.9831 (+2.1909 to +3.8086), better in 82 %
+  generic+veil +2.8091 (+2.0696 to +3.6174), better in 80 %
+  generic+lobe +3.0747 (+2.2969 to +3.8920), better in 82 %
+[rest region PSNR: base 24.932]
+  ulr      +0.1543 (+0.0643 to +0.2600), better in 69 %
+  generic  +2.7140 (+1.8876 to +3.5909), better in 79 %
+  generic+veil +2.1729 (+1.3724 to +3.0162), better in 74 %
+  generic+lobe +2.8714 (+1.9926 to +3.7914), better in 81 %
+[matched excess in the non-Lambertian region: base +0.01141; negative change = smaller excess]
+  ulr      change +0.00003 (-0.00091 to +0.00135), +0.2 %
+  generic  change -0.00233 (-0.00750 to +0.00272), -20.4 %
+  generic+veil change -0.00251 (-0.00712 to +0.00222), -22.0 %
+  generic+lobe change -0.00219 (-0.00741 to +0.00300), -19.2 %
+[fitted outer targets, PSNR: base 25.254]
+  generic  36.434 (+11.180)
+  generic+veil 38.582 (+13.328)
+  generic+lobe 37.400 (+12.147)
+[fitted generic_depth_scale: mean over non-Lambertian context pixels 1.0307, over the rest 1.0210; larger in non-Lambertian pixels in 64 % of scenes]
+[fitted generic+veil_depth_scale: mean over non-Lambertian context pixels 1.0257, over the rest 1.0188; larger in non-Lambertian pixels in 62 % of scenes]
+[fitted generic+veil_beta: mean over non-Lambertian context pixels 0.0859, over the rest 0.0512; larger in non-Lambertian pixels in 99 % of scenes]
+[fitted generic+veil_m: mean over non-Lambertian context pixels 2.0250, over the rest 2.0160; larger in non-Lambertian pixels in 54 % of scenes]
+[fitted generic+veil_m_weighted: mean over non-Lambertian context pixels 2.0685]
+[fitted generic+lobe_depth_scale: mean over non-Lambertian context pixels 1.0293, over the rest 1.0193; larger in non-Lambertian pixels in 66 % of scenes]
+[fitted generic+lobe_lobe_s: mean over non-Lambertian context pixels 0.0154, over the rest 0.0137; larger in non-Lambertian pixels in 80 % of scenes]

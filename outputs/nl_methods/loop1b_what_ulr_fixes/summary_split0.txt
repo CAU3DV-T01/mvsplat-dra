@@ -1,0 +1,20 @@
+
+=== random-origin scenes (n = 164), split 0 ===
+[image metrics]  variant: PSNR (difference to reference, 95 % interval, share of scenes better) | SSIM | LPIPS
+  base     PSNR 25.867 (+0.000, +0.000 to +0.000,   0 %) | SSIM 0.8601 (+0.0000) | LPIPS 0.1317 (+0.0000)
+  ulr      PSNR 26.204 (+0.338, +0.270 to +0.409,  84 %) | SSIM 0.8648 (+0.0046) | LPIPS 0.1278 (-0.0038)
+  shrink_0.6 PSNR 26.128 (+0.261, +0.216 to +0.310,  89 %) | SSIM 0.8637 (+0.0035) | LPIPS 0.1284 (-0.0032)
+  shrink_0.8 PSNR 26.182 (+0.316, +0.260 to +0.377,  88 %) | SSIM 0.8644 (+0.0042) | LPIPS 0.1279 (-0.0038)
+  sharp_1.5 PSNR 26.183 (+0.316, +0.241 to +0.393,  78 %) | SSIM 0.8647 (+0.0046) | LPIPS 0.1283 (-0.0034)
+  sharp_2  PSNR 26.143 (+0.276, +0.199 to +0.364,  74 %) | SSIM 0.8644 (+0.0042) | LPIPS 0.1290 (-0.0026)
+  ulr_gain PSNR 26.264 (+0.397, +0.310 to +0.498,  84 %) | SSIM 0.8650 (+0.0049) | LPIPS 0.1274 (-0.0042)
+
+=== outlier-origin scenes (n = 80), split 0 ===
+[image metrics]  variant: PSNR (difference to reference, 95 % interval, share of scenes better) | SSIM | LPIPS
+  base     PSNR 25.004 (+0.000, +0.000 to +0.000,   0 %) | SSIM 0.8396 (+0.0000) | LPIPS 0.1730 (+0.0000)
+  ulr      PSNR 25.287 (+0.283, +0.201 to +0.361,  81 %) | SSIM 0.8441 (+0.0045) | LPIPS 0.1677 (-0.0053)
+  shrink_0.6 PSNR 25.236 (+0.232, +0.179 to +0.291,  91 %) | SSIM 0.8429 (+0.0034) | LPIPS 0.1689 (-0.0040)
+  shrink_0.8 PSNR 25.275 (+0.271, +0.204 to +0.344,  89 %) | SSIM 0.8436 (+0.0041) | LPIPS 0.1681 (-0.0048)
+  sharp_1.5 PSNR 25.258 (+0.254, +0.163 to +0.341,  75 %) | SSIM 0.8441 (+0.0046) | LPIPS 0.1679 (-0.0051)
+  sharp_2  PSNR 25.214 (+0.210, +0.108 to +0.316,  68 %) | SSIM 0.8438 (+0.0042) | LPIPS 0.1686 (-0.0044)
+  ulr_gain PSNR 25.298 (+0.294, +0.191 to +0.398,  76 %) | SSIM 0.8446 (+0.0051) | LPIPS 0.1675 (-0.0055)

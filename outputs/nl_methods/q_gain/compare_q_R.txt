@@ -1,0 +1,7 @@
+A = q_gain, B = q_R; differences A - B on the 'dra' column
+=== random-origin scenes (n = 200) ===
+  image PSNR        -0.0362 (-0.0560 to -0.0177), better in 40 %
+  region nlnew      +0.0133 (-0.0024 to +0.0284), better in 61 % (186 scenes)
+  region lum        -0.2718 (-0.3683 to -0.1895), better in 22 % (157 scenes)
+  region rest       -0.0267 (-0.0473 to -0.0075), better in 46 % (200 scenes)
+  matched excess    -0.00001 (-0.00013 to +0.00011); negative = A has the smaller excess

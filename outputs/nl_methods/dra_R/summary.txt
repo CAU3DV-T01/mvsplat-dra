@@ -1,0 +1,49 @@
+=== all-origin scenes (n = 1220) ===
+[image PSNR]
+  base       26.4257
+  ulr        26.8046  vs base +0.3789 (+0.3525 to +0.4058), better in 85 %
+  dra        26.9523  vs base +0.5266 (+0.4881 to +0.5676), better in 89 %
+  dra_blend  26.8317  vs base +0.4060 (+0.3785 to +0.4347), better in 87 %
+  dra_novirt 26.9528  vs base +0.5271 (+0.4879 to +0.5662), better in 89 %
+  dra vs ulr +0.1476 (+0.1192 to +0.1788), better in 79 %
+[image SSIM]
+  base       0.8699
+  ulr        0.8750  vs base +0.0051 (+0.0047 to +0.0055), better in 92 %
+  dra        0.8759  vs base +0.0061 (+0.0057 to +0.0065), better in 91 %
+  dra_blend  0.8755  vs base +0.0056 (+0.0053 to +0.0060), better in 93 %
+  dra_novirt 0.8760  vs base +0.0062 (+0.0058 to +0.0066), better in 92 %
+  dra vs ulr +0.0010 (+0.0008 to +0.0012), better in 76 %
+[image LPIPS (lower is better; differences are base - variant)]
+  base       0.1279
+  ulr        0.1235  vs base +0.0044 (+0.0041 to +0.0047), better in 87 %
+  dra        0.1228  vs base +0.0050 (+0.0047 to +0.0054), better in 88 %
+  dra_blend  0.1230  vs base +0.0048 (+0.0045 to +0.0052), better in 88 %
+  dra_novirt 0.1228  vs base +0.0051 (+0.0047 to +0.0055), better in 87 %
+  dra vs ulr +0.0007 (+0.0005 to +0.0008), better in 77 %
+[region nlnew: PSNR difference, 1129 scenes, base 22.055]
+  ulr        vs base +0.3372 (+0.3060 to +0.3677), better in 81 %
+  dra        vs base +0.5613 (+0.5200 to +0.6045), better in 91 %
+  dra_blend  vs base +0.3755 (+0.3431 to +0.4090), better in 81 %
+  dra_novirt vs base +0.5594 (+0.5179 to +0.6024), better in 90 %
+  dra vs ulr  +0.2241 (+0.1952 to +0.2579), better in 85 %
+[region lum: PSNR difference, 996 scenes, base 30.450]
+  ulr        vs base +0.3604 (+0.3087 to +0.4140), better in 72 %
+  dra        vs base +0.4047 (+0.3390 to +0.4735), better in 65 %
+  dra_blend  vs base +0.4217 (+0.3650 to +0.4839), better in 72 %
+  dra_novirt vs base +0.4662 (+0.4008 to +0.5345), better in 69 %
+  dra vs ulr  +0.0443 (+0.0021 to +0.0895), better in 48 %
+[region rest: PSNR difference, 1220 scenes, base 26.449]
+  ulr        vs base +0.2515 (+0.2298 to +0.2735), better in 81 %
+  dra        vs base +0.3807 (+0.3433 to +0.4203), better in 83 %
+  dra_blend  vs base +0.2730 (+0.2484 to +0.2971), better in 82 %
+  dra_novirt vs base +0.3785 (+0.3411 to +0.4191), better in 83 %
+  dra vs ulr  +0.1292 (+0.0974 to +0.1634), better in 71 %
+[matched excess |error| in the unsaturated non-Lambertian region, 1147 scenes; negative = smaller excess]
+  base       +0.01750
+  ulr        +0.01616  change -0.00135 (-0.00170 to -0.00103), -7.7 %
+  dra        +0.01537  change -0.00213 (-0.00266 to -0.00164), -12.2 %
+  dra_blend  +0.01587  change -0.00163 (-0.00204 to -0.00126), -9.3 %
+  dra_novirt +0.01543  change -0.00207 (-0.00261 to -0.00157), -11.9 %
+[DRA map 'beta' on the target: mean in nlnew 0.0271, in rest 0.0225, larger in nlnew in 81 % of 1154 scenes]
+[DRA map 'virt' on the target: mean in nlnew 0.0097, in rest 0.0088, larger in nlnew in 69 % of 1154 scenes]
+[DRA map 'wshift' on the target: mean in nlnew 0.0608, in rest 0.0468, larger in nlnew in 79 % of 1154 scenes]

@@ -1,0 +1,19 @@
+80 scenes (random origin, unsaturated non-Lambertian share of the middle target >= 0.1); mean share 0.243
+held-out middle target: difference to the released model, mean over scenes (95 % interval)
+[image PSNR: base 24.181]
+  ulr      +0.1551 (+0.0804 to +0.2552), better in 74 %
+  glow     +1.1217 (+0.8651 to +1.3929), better in 88 %
+[non-Lambertian region PSNR: base 22.214]
+  ulr      +0.1343 (+0.0822 to +0.1963), better in 72 %
+  glow     +1.0087 (+0.7991 to +1.2309), better in 88 %
+[rest region PSNR: base 24.932]
+  ulr      +0.1543 (+0.0673 to +0.2611), better in 69 %
+  glow     +1.1128 (+0.8256 to +1.4265), better in 84 %
+[matched excess in the non-Lambertian region: base +0.01141; negative change = smaller excess]
+  ulr      change +0.00003 (-0.00088 to +0.00128), +0.2 %
+  glow     change -0.00334 (-0.00650 to -0.00059), -29.3 %
+[fitted outer targets, PSNR: base 25.254]
+  glow     27.823 (+2.570)
+[fitted glow_beta: mean over non-Lambertian context pixels 0.1241, over the rest 0.0858; larger in non-Lambertian pixels in 91 % of scenes]
+[fitted glow_m: mean over non-Lambertian context pixels 2.1663, over the rest 2.1183; larger in non-Lambertian pixels in 71 % of scenes]
+[fitted glow_m_weighted: mean over non-Lambertian context pixels 2.2653]

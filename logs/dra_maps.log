@@ -1,0 +1,30 @@
+/home/jongminlee/dwm/envs/dwm/lib/python3.12/site-packages/hydra/_internal/defaults_list.py:251: UserWarning: In 'main': Defaults list is missing `_self_`. See https://hydra.cc/docs/1.2/upgrades/1.0_to_1.1/default_composition_order for more information
+  warnings.warn(msg, UserWarning)
+/home/jongminlee/nl_final/repo/analysis/nl_common.py:61: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  state = torch.load(REPO / "checkpoints/re10k.ckpt", map_location="cpu")["state_dict"]
+/home/jongminlee/dwm/envs/dwm/lib/python3.12/site-packages/hydra/_internal/defaults_list.py:251: UserWarning: In 'main': Defaults list is missing `_self_`. See https://hydra.cc/docs/1.2/upgrades/1.0_to_1.1/default_composition_order for more information
+  warnings.warn(msg, UserWarning)
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:616: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+/home/jongminlee/nl_final/venv/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  20%|██        | 1/5 [00:05<00:20,  5.02s/it]
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+Loading weights:  44%|████▍     | 163/372 [00:00<00:00, 1208.53it/s][ALoading weights: 100%|██████████| 372/372 [00:00<00:00, 2676.66it/s]
+Loading pipeline components...:  40%|████      | 2/5 [00:05<00:07,  2.41s/it]Loading pipeline components...:  60%|██████    | 3/5 [00:07<00:03,  1.99s/it]Loading pipeline components...:  80%|████████  | 4/5 [00:07<00:01,  1.34s/it]Loading pipeline components...: 100%|██████████| 5/5 [00:07<00:00,  1.05it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:07<00:00,  1.54s/it]
+1 scenes, 1.1 min
+5 scenes, 1.4 min
+/home/jongminlee/nl_final/repo/MVSplat/../analysis/nl_dra.py:616: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  for ex in torch.load(chunk):
+100 scenes, 9.4 min
+200 scenes, 17.7 min
+300 scenes, 25.8 min
+400 scenes, 34.1 min
+500 scenes, 42.3 min
+600 scenes, 50.5 min
+700 scenes, 58.7 min
+800 scenes, 66.9 min
+900 scenes, 75.1 min
+1000 scenes, 83.3 min
+1100 scenes, 91.4 min
+1200 scenes, 99.5 min
