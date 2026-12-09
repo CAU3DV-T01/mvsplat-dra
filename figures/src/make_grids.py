@@ -87,12 +87,49 @@ def case_block(x, y_top, w, gap, r, title, fs, title_fs, style=GOOD, bold=True):
     return t, y_top - (y_crop - 0.44)
 
 
-def teaser(case, out):
+def badge(x, y, text, fill, anchor="south east", font="\\footnotesize", opacity=1.0):
+    """Rounded label with white text, anchored at (x, y)."""
+    return (f"\\node[anchor={anchor},inner xsep=2.4pt,inner ysep=1.3pt,rounded corners=1.6pt,fill={fill},draw=white,line width=0.35pt,draw opacity=0.9,"
+            f"fill opacity={opacity},text opacity=1,text=white,font={font}] at ({x:.4f},{y:.4f}) {{{text}}};\n")
+
+
+def teaser(case, out, tags=("doubled, smeared", "single highlight")):
+    """Column-width teaser: header chips, the three renders with PSNR badges, zoom funnels from the box to the crops,
+    and short tags on the MVSplat and DRA crops. Same footprint as the plain grid (8.25 x 6.55 cm)."""
     r = rows("light.csv")[case]
-    W, gap = 8.25, 0.1
+    W, gap, head, zgap = 8.25, 0.1, 0.5, 0.54
     w = (W - 2 * gap) / 3
-    t, _ = case_block(0, 0, w, gap, r, None, "\\small", "\\small")
-    Path(out).write_text(PRE + t + POST, encoding="utf-8")
+    d = f"{IMG.as_posix()}/{r['dir']}"
+    names = ("MVSplat", "Ours", "GT")
+    imgs = (f"{d}/mvsplat_plain.png", f"{d}/dra_plain.png", f"{d}/gt_plain.png")
+    bx, by, n = r["box"]
+    s = w / 256
+    y_full = -head - w
+    y_crop = y_full - zgap - w
+    bold, small = "\\small\\bfseries", "\\scriptsize\\bfseries"
+    t = ""
+    for i, (h, img) in enumerate(zip(names, imgs)):
+        x = i * (w + gap)
+        ours = h == "Ours"
+        chip_h = head - 0.1
+        t += (f"\\fill[{'chipO' if ours else 'chipG'},rounded corners=2pt] ({x:.4f},{-chip_h:.4f}) rectangle ({x + w:.4f},0);\n"
+              f"\\node[font={bold},text={'white' if ours else 'black'}] at ({x + w / 2:.4f},{-chip_h / 2:.4f}) {{{h}}};\n")
+        x0, x1, yb = x + bx * s, x + (bx + n) * s, y_full + w - (by + n) * s
+        t += (f"\\fill[boxY,fill opacity=0.22] ({x0:.4f},{y_full:.4f}) -- ({x1:.4f},{y_full:.4f}) -- "
+              f"({x + w:.4f},{y_crop + w:.4f}) -- ({x:.4f},{y_crop + w:.4f}) -- cycle;\n")
+        t += full(x, y_full, w, img, r["box"], GOOD)
+        t += (f"\\draw[boxY,line width=0.6pt] ({x0:.4f},{yb:.4f}) -- ({x:.4f},{y_crop + w:.4f}) "
+              f"({x1:.4f},{yb:.4f}) -- ({x + w:.4f},{y_crop + w:.4f});\n")
+        t += crop(x, y_crop, w, img, r["box"], GOOD)
+        if h != "GT":
+            fill, op, font = ("chipO", 0.95, bold) if ours else ("black", 0.6, "\\small")
+            t += badge(x + w - 0.06, y_full + 0.06, f"{r['psnr'][i]:.2f}\\,dB", fill, font=font, opacity=op)
+            t += badge(x + w - 0.08, y_crop + 0.08, f"{r['crop'][i]:.2f}\\,dB", fill, font=font, opacity=op)
+            if tags:
+                t += badge(x + 0.08, y_crop + w - 0.08, tags[i], "chipO" if ours else "boxR", anchor="north west", font=small,
+                           opacity=0.95)
+    Path(out).write_text(PRE.replace("\\begin{document}", "\\definecolor{chipO}{RGB}{226,128,38}\n"
+                                     "\\definecolor{chipG}{RGB}{228,228,228}\n\\begin{document}") + t + POST, encoding="utf-8")
 
 
 def grid(name, cases, out, style=GOOD, bold=True):
@@ -115,7 +152,7 @@ def grid(name, cases, out, style=GOOD, bold=True):
 if __name__ == "__main__":
     teaser("11357e0934f26aed:94", "Fig_1.tex")
     for c in ("088b93f15ca8745d:80", "000c3ab189999a83:29"):  # alternative teasers
-        teaser(c, f"Fig_1_alt_{c[:8]}.tex")
+        teaser(c, f"Fig_1_alt_{c[:8]}.tex", tags=None)
     grid("light.csv", [("56f35362431e18dd:126", "(a) Glossy counter top"),
                        ("088b93f15ca8745d:80", "(b) Stainless range hood"),
                        ("90a62bad0442448d:33", "(c) Backlit glass door")], "Fig_3.tex")
@@ -124,5 +161,8 @@ if __name__ == "__main__":
                       ("aed2be03745359e1:21", "(c) Door in one context view")], "Fig_4.tex", style=BAD, bold=False)
     grid("light.csv", [("53b1b930bfa3659f:84", "(a) Chandelier"),
                        ("d02c38b38d929091:21", "(b) Pendant lamps and a window"),
-                       ("ab4b0f227cf2346f:7", "(c) Mirror facing a window")], "Fig_A1.tex")
+                       ("ab4b0f227cf2346f:7", "(c) Mirror facing a window"),
+                       ("000c3ab189999a83:29", "(d) Reflections on a wood floor"),
+                       ("39e5f256790c3343:19", "(e) Skylight reflected on floor tiles"),
+                       ("d408756bb48232eb:153", "(f) Glossy table before a bright window")], "Fig_A1.tex")
     print("written")

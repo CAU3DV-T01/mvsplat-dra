@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Target-View Re-blending for Non-Lambertian Failures of Feed-Forward Gaussian Splatting</title>
+<meta name="description" content="DRA: a lightweight adapter that defers the view blending of a frozen MVSplat to the target view and repairs smeared, doubled and ghosted highlights.">
+<style>
+  :root {
+    --ink: #1d1d1f; --muted: #5f6368; --line: #e7e7e9; --soft: #f6f6f7;
+    --accent: #e2801f; --accent-d: #b9650f; --yellow: #ffc800;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; color: var(--ink); background: #fff; line-height: 1.6;
+         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+  a { color: var(--accent-d); }
+
+  header.wrap { text-align: center; padding: 60px 20px 18px; }
+  .eyebrow { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+             color: var(--accent-d); background: #fdf1e4; border-radius: 999px; padding: 4px 12px; margin-bottom: 18px; }
+  h1 { font-size: clamp(25px, 3.5vw, 37px); line-height: 1.2; margin: 0 auto 20px; letter-spacing: -.015em; max-width: 900px; text-wrap: balance; }
+  .authors { font-size: 19px; display: flex; justify-content: center; flex-wrap: wrap; gap: 4px 28px; }
+  .affil { color: var(--muted); font-size: 15px; margin-top: 8px; }
+  .links { margin-top: 22px; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 20px; border-radius: 999px; background: var(--ink);
+         color: #fff; text-decoration: none; font-weight: 600; font-size: 15px; transition: background .15s; }
+  .btn:hover { background: #000; }
+  .btn svg { width: 17px; height: 17px; fill: currentColor; }
+
+  section { padding: 34px 0; }
+  section.alt { background: var(--soft); }
+  h2 { font-size: 27px; text-align: center; margin: 0 0 6px; letter-spacing: -.01em; }
+  .sub { text-align: center; color: var(--muted); margin: 0 auto 22px; max-width: 720px; }
+
+  /* case selector */
+  .cases { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 18px; }
+  .case { border: 1.5px solid var(--line); background: #fff; color: var(--ink); border-radius: 999px; padding: 8px 16px;
+          font: inherit; font-size: 14.5px; font-weight: 600; cursor: pointer; transition: all .15s; }
+  .case:hover { border-color: #c9c9cc; }
+  .case[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+  /* T-split viewer */
+  .stage { position: relative; width: min(640px, 100%); aspect-ratio: 1 / 1; margin: 0 auto; border-radius: 14px;
+           overflow: hidden; cursor: crosshair; touch-action: none; user-select: none; background: #222;
+           box-shadow: 0 10px 30px rgba(0,0,0,.18); outline: none; }
+  .stage:focus-visible { box-shadow: 0 0 0 3px var(--accent), 0 10px 30px rgba(0,0,0,.18); }
+  .layer { position: absolute; inset: 0; background-repeat: no-repeat; background-size: 100% 100%; }
+  .hline, .vline { position: absolute; background: #fff; box-shadow: 0 0 4px rgba(0,0,0,.45); pointer-events: none; }
+  .hline { left: 0; right: 0; height: 2px; transform: translateY(-1px); }
+  .vline { bottom: 0; width: 2px; transform: translateX(-1px); }
+  .handle { position: absolute; width: 38px; height: 38px; margin: -19px 0 0 -19px; border-radius: 50%; background: #fff;
+            box-shadow: 0 2px 8px rgba(0,0,0,.35); display: grid; place-items: center; pointer-events: none; }
+  .handle svg { width: 22px; height: 22px; }
+  .box { position: absolute; border: 2px solid var(--yellow); pointer-events: none; box-shadow: 0 0 0 1px rgba(0,0,0,.25); }
+  .tag { position: absolute; font-size: 13px; font-weight: 700; padding: 3px 10px; border-radius: 6px; color: #fff;
+         pointer-events: none; transition: opacity .15s; white-space: nowrap; }
+  .tag-gt { background: rgba(30,30,30,.72); top: 10px; left: 10px; }
+  .tag-mv { background: rgba(30,30,30,.72); bottom: 10px; left: 10px; }
+  .tag-ours { background: var(--accent); bottom: 10px; right: 10px; }
+
+  .controls { display: flex; justify-content: center; align-items: center; gap: 18px; flex-wrap: wrap; margin: 16px 0 6px; }
+  .seg { display: inline-flex; border: 1.5px solid var(--line); border-radius: 999px; overflow: hidden; background: #fff; }
+  .seg button { border: 0; background: transparent; font: inherit; font-size: 14px; font-weight: 600; padding: 7px 15px;
+                cursor: pointer; color: var(--muted); }
+  .seg button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+  label.chk { font-size: 14px; color: var(--muted); display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
+  .stats { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-top: 10px; }
+  .stat { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 8px 16px; font-size: 14.5px; text-align: center; }
+  .stat b { font-size: 17px; }
+  .stat .gain { color: var(--accent-d); font-weight: 700; }
+  .note { text-align: center; color: var(--muted); font-size: 13.5px; margin-top: 12px; }
+
+  .abstract { max-width: 820px; margin: 0 auto; font-size: 16.5px; text-align: justify; hyphens: auto; }
+  figure { margin: 0; }
+  figure img { width: 100%; height: auto; display: block; border-radius: 10px; background: #fff; }
+  figcaption { color: var(--muted); font-size: 14.5px; margin-top: 10px; text-align: center; }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 22px; }
+  .step { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+  .step .n { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--ink);
+             color: #fff; font-size: 13px; font-weight: 700; margin-bottom: 6px; }
+  .step h3 { margin: 0 0 4px; font-size: 16.5px; }
+  .step p { margin: 0; font-size: 14.5px; color: #3c4043; }
+  .eq { text-align: center; font-family: "Times New Roman", Times, serif; font-size: 22px; margin: 22px 0 2px; }
+  .eq-note { text-align: center; color: var(--muted); font-size: 14px; }
+
+  table { border-collapse: collapse; margin: 0 auto; font-size: 15px; min-width: min(760px, 100%); }
+  th, td { padding: 9px 14px; text-align: center; border-bottom: 1px solid var(--line); }
+  th { font-weight: 600; color: var(--muted); font-size: 13.5px; }
+  td:first-child, th:first-child { text-align: left; }
+  tr.ours td { font-weight: 700; background: #fdf1e4; }
+  .table-scroll { overflow-x: auto; }
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 26px; }
+  .card { border-radius: 14px; padding: 16px 18px; background: #fff; border: 1px solid var(--line); }
+  .card .verdict { display: inline-block; font-size: 12.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em;
+                   border-radius: 999px; padding: 3px 10px; margin-bottom: 8px; }
+  .yes { background: #e6f4ea; color: #137333; } .no { background: #fce8e6; color: #b3261e; } .weak { background: #fef7e0; color: #8a6100; }
+  .card h3 { margin: 0 0 4px; font-size: 16px; }
+  .card p { margin: 0; font-size: 14.5px; color: #3c4043; }
+  .eff { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; max-width: 860px; margin: 22px auto 0; }
+  .eff div { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; text-align: center; }
+  .eff b { display: block; font-size: 26px; line-height: 1.15; color: var(--accent-d); letter-spacing: -.01em; }
+  .eff b small { font-size: 15px; font-weight: 700; }
+  .eff span { display: block; font-size: 13.5px; font-weight: 600; margin-top: 2px; }
+  .eff em { display: block; font-style: normal; font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+  ul.limits { max-width: 820px; margin: 0 auto; padding-left: 20px; }
+  ul.limits li { margin-bottom: 6px; }
+  footer { text-align: center; color: var(--muted); font-size: 13.5px; padding: 30px 0 44px; border-top: 1px solid var(--line); }
+  @media (max-width: 760px) { .steps, .cards { grid-template-columns: 1fr; } .eff { grid-template-columns: repeat(2, 1fr); } }
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <div class="eyebrow">Team 01 &middot; Task T02: Sparse-View 3D Reconstruction</div>
+  <h1>Target-View Re-blending for Non-Lambertian Failures of Feed-Forward Gaussian Splatting</h1>
+  <div class="authors"><span>Jeongjae Lee</span><span>Cheoloh Park</span><span>Minsung Kim</span></div>
+  <div class="affil">CSE 59358-01 3D Machine Intelligence, Fall 2026</div>
+  <div class="links">
+    <a class="btn" href="team01_T02_final_report.pdf">
+      <svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm8 1.5V8h4.5L14 3.5zM8 12h8v1.6H8V12zm0 3.4h8V17H8v-1.6zm0-6.8h4v1.6H8V8.6z"/></svg>
+      Report (PDF)</a>
+    <a class="btn" href="https://github.com/CAU3DV-T01/mvsplat-dra">
+      <svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+      Code</a>
+  </div>
+</header>
+
+<section id="viewer">
+  <div class="wrap">
+    <h2>Interactive comparison</h2>
+    <p class="sub">Move the pointer over the image (drag on touch screens). The <b>top</b> shows the ground truth, the <b>bottom left</b> the frozen MVSplat and the
+      <b>bottom right</b> MVSplat with our adapter. The split starts on the yellow box, where DRA reduces the error most.</p>
+    <div class="cases" id="cases"></div>
+    <div class="stage" id="stage" tabindex="0" role="application"
+         aria-label="Three-way comparison. Move the pointer or use the arrow keys to move the split point.">
+      <div class="layer" id="L-gt"></div>
+      <div class="layer" id="L-mv"></div>
+      <div class="layer" id="L-ours"></div>
+      <div class="box" id="box"></div>
+      <div class="hline" id="hline"></div>
+      <div class="vline" id="vline"></div>
+      <div class="handle" id="handle">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#1d1d1f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 3v18M3 12h18M12 3l-3 3M12 3l3 3M12 21l-3-3M12 21l3-3M3 12l3-3M3 12l3 3M21 12l-3-3M21 12l-3 3"/></svg>
+      </div>
+      <span class="tag tag-gt" id="T-gt">Ground truth</span>
+      <span class="tag tag-mv" id="T-mv">MVSplat</span>
+      <span class="tag tag-ours" id="T-ours">Ours (DRA)</span>
+    </div>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="View">
+        <button id="m-full" aria-pressed="true">Full image</button>
+        <button id="m-zoom" aria-pressed="false">Zoom on box</button>
+      </div>
+      <label class="chk"><input type="checkbox" id="showbox" checked> Show box</label>
+    </div>
+    <div class="stats" id="stats"></div>
+    <p class="note">Held-out RealEstate10K target views, rendered at 256&times;256 from two context views. These are selected
+      examples; the box comes from a fixed rule (the 64&times;64 window where DRA lowers the error most).</p>
+  </div>
+</section>
+
+<section class="alt" id="abstract">
+  <div class="wrap">
+    <h2>Abstract</h2>
+    <p class="abstract">Feed-forward Gaussian splatting reconstructs a 3D scene from a few posed images in a single forward
+      pass, which brings instant 3D capture from casual photos within reach. These models assume that a surface looks the
+      same from every viewpoint. On glossy surfaces, mirrors and glass, and around lamps and bright windows, this assumption
+      breaks, and the rendered views show smeared, doubled or ghosted highlights. Studying this failure in MVSplat, a
+      representative two-view model, we find that it stems less from wrong geometry than from how the model blends its two
+      input (context) views, regardless of where the target camera is. We therefore propose the Deferred Re-blending Adapter
+      (DRA), a lightweight module that keeps MVSplat frozen and defers the blending decision to the target view. DRA renders
+      the Gaussians of each context view separately at the target camera, looks up each visible surface point in both context
+      images, and lets a small U-Net decide per pixel how to re-weight the views, which observed color to keep, and how
+      strongly to correct. On held-out RealEstate10K scenes, DRA consistently improves the frozen baseline at a small cost,
+      most of all around highlights and lights. A controlled ablation shows that reflection-specific cues from per-scene
+      models do not help with two views, which identifies target-view re-blending as the mechanism that matters.</p>
+  </div>
+</section>
+
+<section id="method">
+  <div class="wrap">
+    <h2>Method</h2>
+    <p class="sub">MVSplat blends its two context views with weights that ignore the target camera. DRA keeps MVSplat frozen
+      and makes this decision again at the target view.</p>
+    <figure>
+      <img src="static/overview.png" alt="Overview of the Deferred Re-blending Adapter" loading="lazy">
+      <figcaption>Overview of the Deferred Re-blending Adapter (DRA). Only the small U-Net is trained.</figcaption>
+    </figure>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Per-view buffers</h3>
+        <p>Rasterize the Gaussians of each context view separately at the target pose, which splits the MVSplat rendering
+          into the color and weight that each view contributes.</p></div>
+      <div class="step"><div class="n">2</div><h3>Surface lookup</h3>
+        <p>Project each visible surface point into both context images and read the colors that the two cameras actually
+          observed there.</p></div>
+      <div class="step"><div class="n">3</div><h3>Learned re-blending</h3>
+        <p>A U-Net with 463&thinsp;k parameters re-weights the two views, selects an observed color and gates the
+          correction per pixel.</p></div>
+    </div>
+    <div class="eq"><i>&Itilde;</i> = <i>C<sub>T</sub></i> + <i>&beta;</i> (<i>E</i> &minus; <i>C<sub>T</sub></i>)</div>
+    <p class="eq-note">re-weighted rendering <i>C<sub>T</sub></i>, selected color <i>E</i>, gate <i>&beta;</i>; with equal view
+      weights and a closed gate, DRA returns exactly the MVSplat rendering.</p>
+  </div>
+</section>
+
+<section class="alt" id="results">
+  <div class="wrap">
+    <h2>Results</h2>
+    <p class="sub">1,220 held-out RealEstate10K scenes (3,660 target views), same frozen checkpoint, frames and metric code
+      for every method. Region PSNR counts only pixels that MVSplat covers.</p>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>Method</th><th>PSNR&uarr;</th><th>SSIM&uarr;</th><th>LPIPS&darr;</th><th>NL PSNR</th><th>Bright PSNR</th><th>Rest PSNR</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>MVSplat (frozen)</td><td>26.43</td><td>0.870</td><td>0.128</td><td>22.92</td><td>32.23</td><td>27.11</td></tr>
+          <tr><td>ULR rule (training-free)</td><td>26.80</td><td>0.875</td><td>0.124</td><td>23.31</td><td>32.66</td><td>27.35</td></tr>
+          <tr class="ours"><td>DRA-L (ours)</td><td>27.26</td><td>0.878</td><td>0.121</td><td>23.63</td><td>33.09</td><td>27.64</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="eff" aria-label="Cost of DRA">
+      <div><b>463<small>&thinsp;K</small></b><span>trained parameters</span><em>3.9% of MVSplat (12.0&thinsp;M)</em></div>
+      <div><b>+16<small>&thinsp;ms</small></b><span>per scene</span><em>38.6 &rarr; 54.7&thinsp;ms on one H100</em></div>
+      <div><b>+0.02<small>&thinsp;GB</small></b><span>peak GPU memory</span><em>1.38 &rarr; 1.40&thinsp;GB</em></div>
+      <div><b>48<small>&thinsp;min</small></b><span>training</span><em>one H100, 40k steps</em></div>
+    </div>
+    <div class="cards">
+      <div class="card"><span class="verdict yes">Supported</span><h3>Learned re-blending beats the rule</h3>
+        <p>DRA improves on the training-free ULR rule in 93% of held-out scenes, so a learned decision at the target view
+          goes beyond the angular prior.</p></div>
+      <div class="card"><span class="verdict no">Rejected</span><h3>Reflection cues do not help</h3>
+        <p>Adding normals, reflected rays, Fresnel terms and virtual-depth lookups (DRA-R) is slightly worse in every
+          region. The gain comes from re-blending, not from reflection modeling.</p></div>
+      <div class="card"><span class="verdict weak">Weak</span><h3>The gate finds NL regions</h3>
+        <p>The gate opens slightly more on non-Lambertian than on other pixels, in 70% of scenes. DRA repairs a blending
+          error that is worst near highlights but present everywhere.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="limits">
+  <div class="wrap">
+    <h2>Scope and limitations</h2>
+    <ul class="limits">
+      <li>A reduced experiment: DRA is trained on one half of the RE10K test split (the training split was unavailable) and
+        evaluated on the disjoint other half.</li>
+      <li>DRA can only choose among colors that a context view observed; a flare or reflection seen by one view only is not
+        recovered, and DRA can make it worse.</li>
+      <li>A per-patch oracle over the same candidates gains more than twice as much, so a better selector, more training data
+        and other feed-forward backbones are the next steps.</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Team 01 &middot; CSE 59358-01 3D Machine Intelligence, Fall 2026. Built on
+    <a href="https://github.com/donydchen/mvsplat">MVSplat</a> (Chen et al., ECCV 2024).</div>
+</footer>
+
+<script>
+(() => {
+  const CASES = [
+    {id: "11357e0934f26aed_94", label: "Floor highlight", psnr: [23.76, 25.23], box: [136, 136, 64], boxPsnr: [18.17, 25.32]},
+    {id: "56f35362431e18dd_126", label: "Glossy counter", psnr: [27.57, 30.87], box: [108, 192, 64], boxPsnr: [18.41, 24.78]},
+    {id: "088b93f15ca8745d_80", label: "Range hood", psnr: [23.49, 26.18], box: [20, 12, 64], boxPsnr: [20.04, 26.48]},
+    {id: "000c3ab189999a83_29", label: "Wood floor", psnr: [20.34, 20.73], box: [84, 132, 64], boxPsnr: [19.61, 26.50]},
+    {id: "d408756bb48232eb_153", label: "Table and window", psnr: [21.05, 23.05], box: [120, 124, 64], boxPsnr: [15.41, 23.18]},
+  ];
+  const $ = (id) => document.getElementById(id);
+  const stage = $("stage"), layers = {gt: $("L-gt"), mv: $("L-mv"), ours: $("L-ours")};
+  const tags = {gt: $("T-gt"), mv: $("T-mv"), ours: $("T-ours")};
+  let cur = 0, zoom = false, X = 50, Y = 50;
+
+  CASES.forEach((c) => ["gt", "mvsplat", "ours"].forEach((k) => { const im = new Image(); im.src = `static/cases/${c.id}/${k}.png`; }));
+
+  const casesEl = $("cases");
+  CASES.forEach((c, i) => {
+    const b = document.createElement("button");
+    b.className = "case"; b.textContent = c.label; b.setAttribute("aria-pressed", i === 0);
+    b.onclick = () => select(i);
+    casesEl.appendChild(b);
+  });
+
+  function home() {
+    const [x, y, n] = CASES[cur].box;
+    if (zoom) { X = 50; Y = 42; return; }
+    X = clamp(100 * (x + n / 2) / 256, 12, 88);
+    Y = clamp(100 * (y + n / 2) / 256, 14, 86);
+  }
+  function clamp(v, a, b) { return Math.min(b, Math.max(a, v)); }
+
+  function paint() {
+    const c = CASES[cur], [x, y, n] = c.box;
+    const src = {gt: "gt", mv: "mvsplat", ours: "ours"};
+    for (const k in layers) {
+      const L = layers[k];
+      L.style.backgroundImage = `url(static/cases/${c.id}/${src[k]}.png)`;
+      if (zoom) {
+        const s = 256 / n;
+        L.style.backgroundSize = `${s * 100}% ${s * 100}%`;
+        L.style.backgroundPosition = `${100 * x / (256 - n)}% ${100 * y / (256 - n)}%`;
+      } else {
+        L.style.backgroundSize = "100% 100%";
+        L.style.backgroundPosition = "0 0";
+      }
+    }
+    const box = $("box");
+    box.style.display = !zoom && $("showbox").checked ? "block" : "none";
+    Object.assign(box.style, {left: `${100 * x / 256}%`, top: `${100 * y / 256}%`, width: `${100 * n / 256}%`, height: `${100 * n / 256}%`});
+    const d = (a, b) => (b - a >= 0 ? "+" : "") + (b - a).toFixed(2);
+    $("stats").innerHTML =
+      `<div class="stat">Image PSNR<br>MVSplat <b>${c.psnr[0].toFixed(2)}</b> &rarr; Ours <b>${c.psnr[1].toFixed(2)}</b> dB <span class="gain">(${d(...c.psnr)})</span></div>` +
+      `<div class="stat">Box PSNR<br>MVSplat <b>${c.boxPsnr[0].toFixed(2)}</b> &rarr; Ours <b>${c.boxPsnr[1].toFixed(2)}</b> dB <span class="gain">(${d(...c.boxPsnr)})</span></div>`;
+    split();
+  }
+
+  function split() {
+    layers.gt.style.clipPath = `inset(0 0 ${100 - Y}% 0)`;
+    layers.mv.style.clipPath = `inset(${Y}% ${100 - X}% 0 0)`;
+    layers.ours.style.clipPath = `inset(${Y}% 0 0 ${X}%)`;
+    $("hline").style.top = `${Y}%`;
+    Object.assign($("vline").style, {left: `${X}%`, top: `${Y}%`});
+    Object.assign($("handle").style, {left: `${X}%`, top: `${Y}%`});
+    tags.gt.style.opacity = Y > 11 ? 1 : 0;
+    tags.mv.style.opacity = X > 22 && Y < 90 ? 1 : 0;
+    tags.ours.style.opacity = X < 74 && Y < 90 ? 1 : 0;
+  }
+
+  function select(i) {
+    cur = i;
+    [...casesEl.children].forEach((b, j) => b.setAttribute("aria-pressed", j === i));
+    home(); paint();
+  }
+  function setMode(z) {
+    zoom = z; $("m-full").setAttribute("aria-pressed", !z); $("m-zoom").setAttribute("aria-pressed", z);
+    home(); paint();
+  }
+  $("m-full").onclick = () => setMode(false);
+  $("m-zoom").onclick = () => setMode(true);
+  $("showbox").onchange = paint;
+
+  function move(e) {
+    const r = stage.getBoundingClientRect();
+    X = clamp(100 * (e.clientX - r.left) / r.width, 0, 100);
+    Y = clamp(100 * (e.clientY - r.top) / r.height, 0, 100);
+    split();
+  }
+  // mouse: the split follows the pointer; touch and pen: drag
+  let pending = null;
+  const follow = (e) => { pending = e; requestAnimationFrame(() => { if (pending) { move(pending); pending = null; } }); };
+  stage.addEventListener("pointerdown", (e) => { if (e.pointerType !== "mouse") stage.setPointerCapture(e.pointerId); move(e); });
+  stage.addEventListener("pointermove", (e) => { if (e.pointerType === "mouse" || stage.hasPointerCapture(e.pointerId)) follow(e); });
+  const end = (e) => { if (stage.hasPointerCapture(e.pointerId)) stage.releasePointerCapture(e.pointerId); };
+  stage.addEventListener("pointerup", end);
+  stage.addEventListener("pointercancel", end);
+  stage.addEventListener("keydown", (e) => {
+    const step = e.shiftKey ? 8 : 2, k = e.key;
+    if (k === "ArrowLeft") X -= step; else if (k === "ArrowRight") X += step;
+    else if (k === "ArrowUp") Y -= step; else if (k === "ArrowDown") Y += step; else return;
+    e.preventDefault(); X = clamp(X, 0, 100); Y = clamp(Y, 0, 100); split();
+  });
+
+  select(0);
+})();
+</script>
+</body>
+</html>

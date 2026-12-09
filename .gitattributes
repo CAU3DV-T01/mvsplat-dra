@@ -3,3 +3,6 @@
 *.png binary
 *.jpg binary
 *.pdf binary
+
+# The project page (docs/) holds RE10K frames; keep it out of the code zip made with git archive.
+docs/** export-ignore

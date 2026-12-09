@@ -3,6 +3,7 @@
 Code of Team 01, task T02 (sparse-view 3D reconstruction), CSE 59358-01 3D Machine Intelligence, Fall 2026.
 The report is `team01_T02_final_report.pdf`.
 
+- **Project page:** https://cau3dv-t01.github.io/mvsplat-dra/ (source in `docs/`)
 - **Repository:** https://github.com/CAU3DV-T01/mvsplat-dra
 - **Commit at the deadline (2026-12-09 23:59 KST):** `TODO: commit hash`
 
@@ -48,6 +49,7 @@ first name. **DRA-L** is the main model. **DRA-R** adds reflection cues
 ├── analysis/    all experiment code; the final method is analysis/nl_dra.py
 ├── scripts/     environment setup, data preparation, run chains of the report
 ├── figures/src/ TikZ sources and build script of the report figures
+├── docs/        project page (GitHub Pages); not part of the code zip
 ├── envs/        pip freeze of every environment (envs/h100.txt = the report experiments)
 ├── outputs/     small result files of every run (summaries, comparisons, profiles, curves, per-case tables)
 ├── logs/        text logs of the runs on the H100 server
@@ -206,6 +208,11 @@ Every result file named below is already in `outputs/nl_methods/`, and every log
 - Region PSNR is averaged over the scenes that contain the region. The bracketed intervals are paired 95 % bootstrap
   intervals over scenes.
 - The `ulr_pp` column (a pull-push hole-filling control) is a discarded experiment and is not used in the report.
+
+**Project page.** `docs/index.html` is a single static page. Its viewer images in `docs/static/cases` are the renders in
+`outputs/nl_methods/paper_fig/light`, and `docs/static/overview.png` is Fig. 2.
+
+**Code zip.** `git archive --format=zip -o team01_T02_final_code.zip HEAD` packs the repository without `docs/`.
 
 **Figure build details.**
 - `figures/src/build.sh` copies the renders from `outputs/nl_methods/paper_fig` into `figures/img`, writes the TikZ
